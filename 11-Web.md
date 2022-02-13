@@ -23,9 +23,9 @@ _Für die Kommunikation mit dem Internet ist das Modul `requests` bestens geeign
 Dieses ist nicht im Standardpaket von Python enthalten und muss zuerst installiert werden._  
   
 _Öffne dazu in PyCharm 'File' > 'Settings', suche dort nach 'Project Interpreter' und klicke oben rechts auf das Plus_  
-![startmenu](https://github.com/eraymann/py-tutorial/blob/master/screenshots/project_interpreter.png)  
+![startmenu](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/project_interpreter.png)  
 Suche dann nach 'requests' und klicke unten links auf 'Install Package'  
-![startmenu](https://github.com/eraymann/py-tutorial/blob/master/screenshots/requests_install.png)  
+![startmenu](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/requests_install.png)  
 
 _Innerhalb des Bundesnetzes erscheinen u.U. Fehlermeldungen, und/oder das Package kann gar nicht installiert werden._  
 _Die Übungsleitung hilft euch gerne weiter._

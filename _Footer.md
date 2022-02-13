@@ -1,1 +1,1 @@
-Finde mehr [interaktive Beispiele](https://github.com/eraymann/py-tutorial/tree/master/notebooks) zu den meisten Kapiteln als Python Notebook.
+Finde mehr [interaktive Beispiele](https://github.com/hansmannj/py-tutorial/tree/master/notebooks) zu den meisten Kapiteln als Python Notebook.

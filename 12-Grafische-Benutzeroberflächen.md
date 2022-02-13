@@ -78,7 +78,7 @@ class Widgets:
 # Programm ausführen
 Widgets()
 ```
-![widgets](https://github.com/eraymann/py-tutorial/blob/master/screenshots/widgets.png)
+![widgets](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/widgets.png)
 
 ***
 _Im Beispiel oben haben wir die Widgets einfach nacheinander ins Hauptfenster gepackt (oder zuerst in ein `frame` verschachtelt), dabei die Abstände zu umliegenden Widget angegeben (`padx`, `pady`) und die Ausrichtung über `side` gesteuert._ 
@@ -103,7 +103,7 @@ _Komplexere Layouts sind mit dem `grid`-Pattern möglich, wir beschränken uns a
 > `font=("Arial", 100)`
 >
 > _Beispiel:_  
-> ![sehtest](https://github.com/eraymann/py-tutorial/blob/master/screenshots/visual.png)
+> ![sehtest](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/visual.png)
  
 # Form vs. Funktionalität
 Widgets dienen hauptsächlich der Benutzerinteraktion. Wir müssen also lernen, wie wir den Zustand und/oder die Eigenschaften eines Widgets je nach Interaktion abgreifen und/oder manipulieren können.  
@@ -181,9 +181,9 @@ _Es ist aber niemand böse, wenn diese Begriffe gleichwertig verwendet werden._
 
 >
 > _Beispiel:_  
-> ![off](https://github.com/eraymann/py-tutorial/blob/master/screenshots/light_off.png) 
+> ![off](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/light_off.png) 
 >
-> ![on](https://github.com/eraymann/py-tutorial/blob/master/screenshots/light_on.png)
+> ![on](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/light_on.png)
 
 # Events
 Ein Event wird üblicherweise durch den Benutzer ausgelöst, wenn er z.B. mit der Maus einen Button klickt, eine bestimmte Tastenkombination drückt o.ä.  
