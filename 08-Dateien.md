@@ -37,7 +37,7 @@ _In die allererste Zeile des Scripts exakt folgende Zeile einfügen:_
 > 5. Wenn das klappt, schreibe die Nachnamen in alphabetischer Reihenfolge in die Datei `nachnamen_alphabetisch.txt` zu schreiben.
 > 
 > _Tipps:_
-> - Schritt 1 und 2 kannst du auch manuell ohne Programmieren machen, oder du lädst die Datei hier herunter:  https://raw.githubusercontent.com/eraymann/py-tutorial/master/resources/personen.txt
+> - Schritt 1 und 2 kannst du auch manuell ohne Programmieren machen, oder du lädst die Datei hier herunter:  https://raw.githubusercontent.com/hansmannj/py-tutorial/master/resources/personen.txt
 > - Nutze `.strip()` um Zeilenumbrüche zu eliminieren.
 > - Mit `.split(" ")` können Vor- und Nachname in ein Tupel mit zwei Einträgen aufgeteilt werden, die nachher über ihren Index `[]` angesprochen werden können.
 >- `with open` mit dem Parameterwert `"w"` öffnet einen Schreibzugriff (**w**rite) auf eine Datei. Eine bestehende Datei wird überschrieben, eine neue automatisch angelegt.
