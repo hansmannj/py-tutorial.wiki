@@ -49,6 +49,22 @@ Jeder Text (string) ist gleichzeitig eine Liste seiner einzelnen Buchstaben. Die
 lt = sorted('swisstopo')
 ```
 
+Manchmal gibt es Situationen, in denen man beispielsweise den letzten Eintrag in einer Liste wissen möchte. Hierzu kann man negative Indizes verwenden. Der Index -1 gibt den letzten Eintrag einer Liste zurück. -2 würde den zweitletzten Eintrag zurückgeben, usw.:
+
+```python
+einkaufsliste = ['Eier', 'Mehl', 'Butter', 'Backpulver', 'Zucker', 'Ruebli', 'Milch']
+einkaufsliste[-1]
+einkaufsliste[-2]
+```
+
+Es ist auch möglich, bestimmte Ausschnitte aus einer Liste (Range) abzufragen. Wenn man zum Beispiel von der obigen Einkaufsliste die Einträge von zweiter bis vierter Stelle wissen möchte, dann kann man diese so abfragen:
+
+```python
+einkaufsliste[1:5]
+```
+
+Weil das erste Element der Liste den Index 0 hat, ist das zweite im obigen Beispiel also unter dem Index 1 zu finden. Bei einer Range-Abfrage wird der Eintrag mit dem letzten Index in den eckigen Klammern (hier also der Index 5, also die Ruebli) NICHT mit zurückgegeben.
+
 # Set
 Eine Liste kann mehrere identische Elemente haben. Die einfachste Möglichkeit, Duplikate aus einer Liste zu entfernen, ist sie in ein Set umzuwandeln. Ein Set ist im Gegensatz zu einer Liste weniger dynamisch und lässt keine doppelten Einträge zu.
 ```python
