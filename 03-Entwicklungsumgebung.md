@@ -3,7 +3,7 @@ Bisher haben wir auf der Kommandozeile gearbeitet, und alle Eingaben wurden sofo
 
 Es ist möglich, in einem einfachen Texteditor wie Notepad ein Pythonskript zu programmieren. Da dies nicht sehr komfortabel ist, gibt es eine Reihe verschiedener Texteditoren, die für das Programmieren mit Python optimiert sind. In letzter Zeit hat sich **PyCharm** als **IDE**’s (integrated development environment) etabliert.
 
-https://www.jetbrains.com/pycharm/download
+https://www.jetbrains.com/pycharm/download (Dort die Community-Verison herunterladen!)
 
 > **Übung: IDE**  
 > `ide.py` 
