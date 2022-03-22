@@ -39,7 +39,7 @@ _In die allererste Zeile des Scripts exakt folgende Zeile einfügen:_
 > _Tipps:_
 > - Schritt 1 und 2 kannst du auch manuell ohne Programmieren machen, oder du lädst die Datei hier herunter:  https://raw.githubusercontent.com/hansmannj/py-tutorial/master/resources/personen.txt
 > - Nutze `.strip()` um Zeilenumbrüche zu eliminieren.
-> - Mit `.split(" ")` können Vor- und Nachname in ein Tupel mit zwei Einträgen aufgeteilt werden, die nachher über ihren Index `[]` angesprochen werden können.
+> - Mit `.split(" ")` können Vor- und Nachname in eine Liste mit zwei Einträgen aufgeteilt werden, die nachher über ihren Index `[]` angesprochen werden können.
 >- `with open` mit dem Parameterwert `"w"` öffnet einen Schreibzugriff (**w**rite) auf eine Datei. Eine bestehende Datei wird überschrieben, eine neue automatisch angelegt.
 > - Verwende `write()` oder `writelines()` um die Zeilen in das Textfile zu schreiben. Denke an die Zeilenumbrüche `\n`.
 
