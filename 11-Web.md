@@ -7,7 +7,7 @@ In der GIS-Welt müssen z.B. häufig Koordinaten von einem System in ein anderes
 Die swisstopo stellt z.B. einen Dienst (Service) zur Verfügung, mit dem solche Koordinatentransformationen vorgenommen werden können.
 https://www.swisstopo.admin.ch/de/karten-daten-online/calculation-services/m2m.html  
 
-Auf der Webseite heisst es sinngemäss, dass wir über eine bestimmte URL mit der Übergabe der Parameter `easting` und `northig` die umgerechneten Koordinaten erhalten.  
+Auf der Webseite heisst es sinngemäss (Details siehe [Dokumentations-PDF](https://www.swisstopo.admin.ch/content/swisstopo-internet/de/online/calculation-services/m2m/_jcr_content/contentPar/tabs/items/dokumente_und_publik/tabPar/downloadlist/downloadItems/54_1489059076274.download/Report16-03.pdf)), dass wir über eine bestimmte URL mit der Übergabe der Parameter `easting` und `northig` die umgerechneten Koordinaten erhalten.  
 
 Anhand des aufgeführten Beispiels wissen wir, dass unsere URL so aussehen muss:  
 https://geodesy.geo.admin.ch/reframe/wgs84tolv03?easting=7.452&northing=46.928&format=json  
