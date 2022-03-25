@@ -148,7 +148,7 @@ class FormVsFunctionality:
 FormVsFunctionality()
 ```
 
-Im Widget _Button_  ist unter dem Parameter `command` hinterlegt, welche **Methode** beim Klicken ausgeführt werden soll.   
+Im Widget _Button_  ist unter dem Parameter `command` hinterlegt, welche **Methode** beim Klicken ausgeführt werden soll.
 
 Der Button ist im Konstruktor `__init__` definiert, die auszuführende Methode heisst `get_random_int`. 
 Beide Methoden stehen innerhalb der Klasse `FormVsFunctionality` auf derselben Hierarchiestufe (gleiche Einrückung).
@@ -324,16 +324,16 @@ Messages()
 ```
 
 # Das Canvas-Widget
-Ein weiteres widget, das wir uns bisher noch nicht angeschaut haben, ist das `canvas`. Was das kann, sieht man z.B. hier: [TkDocs](https://tkdocs.com/tutorial/canvas.html).
-Man kann es verwenden, um z.B. darin Zeichnungen zu erstellen. Mit einem `canvas` kann man ein sehr einfachen, kleines Malprogramm basteln.
+Ein weiteres Widget, das wir uns bisher noch nicht angeschaut haben, ist das _Canvas_. Was das kann, sieht man z.B. hier: [TkDocs](https://tkdocs.com/tutorial/canvas.html).
+Man kann es verwenden, um z.B. darin Zeichnungen zu erstellen.
 
 > **Übung: Simples Malprogramm**
+> 
 > `pyVinci.py`
-> * Mache Dich ein wenig mit der Dokumentation von `canvas` widgets vertraut.
+> * Mache Dich ein wenig mit der Dokumentation von _Canvas_ widgets vertraut.
 > * Erinnerst Du Dich noch daran, wie wir bestimmte Events verwenden können, mit `bind()`, um damit bestimmte Funktionen auszuführen? Nützliche Events für ein Malprogramm sind beispielsweise `<Button-1>` für die linken Maustaste, oder auch `<B1-Motion>`. Letzteres ist sozusagen ein Dragging, also die Bewegung des Mauszeigers, während die linke Maustaste gedrückt ist. 
 > * Die Koordinaten von der Stelle, an dem ein Event (also z.B. ein Mausklick) ausgelöst wurde, erhält man mit `event.x` bzw. `event.y`
 > * Es gibt nützliche vordefinierte Dialoge, um beispielsweise eine Farbe auszuwählen (`from tkinter.colorchooser import askcolor`).
 > Hier erhält man als Rückgabewert vom Dialog ein Tupel mit zwei Werten: Die gewählte Farbe als RGB oder in hexadezimaler Repräsentation. Wir können den zweiten Wert (Index=1!) verwenden, um die Linienfarbe zu ändern.
 > * Auch um eine Datei zu speichern gibt es bereits einen fertigen Dialog (`from tkinter.filedialog import asksaveasfile`). Hier ist der Rückgabewert entweder der vom Nutzer gewählte Dateiname, oder `None`, falls auch "Abbrechen" geklickt wurde.
 > * Ein weiteres nützliches widget ist vielleicht für dieses Programm `Scale()`. Das gibt einen Schieberegler, mit dem man beispielsweise die Stiftgrösse/Liniendicke wählen kann. Mit `.get()` kann man den aktuell eingestellten Wert ablesen.
-

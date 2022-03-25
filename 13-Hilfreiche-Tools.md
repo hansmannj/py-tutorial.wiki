@@ -1,4 +1,4 @@
-Für viele Aufgaben, die im Arbeitsalltag anfallen, gibt es bereits sehr hilfreiche Python-Werkzeuge, die viele Funktionen zur Verfügung stellen.
+Für viele Aufgaben, die im Arbeitsalltag anfallen, gibt es bereits sehr hilfreiche Python-Werkzeuge, die viele Funktionen zur Verfügung stellen. Im Folgenden werden einige davon kurz vorgestellt.
 
 # pandas
 Das [pandas-Projekt](https://pandas.pydata.org/) hilft beim Einlesen, Analysieren, Bearbeiten und Visualisieren von Daten in verschiedenen Formaten.
@@ -30,7 +30,7 @@ Falls wir beispielsweise, aus welchem Grund auch immer, alle X-Werte mit 2 multi
 df['X neu'] = df['X'] * 2 + 1000
 ```
 
-Damit wird mit nur einer einzelnen Anweisung die Multiplikation und Addition für alle X-Werte vorgenommen. Man braucht dazu also nicht mit einer Schleife über alle Werte zu iterieren.
+Damit wird mit nur einer einzelnen Anweisung die Multiplikation und Addition für alle X-Werte vorgenommen. Man braucht dazu also nicht mit einer Schleife über alle Werte zu iterieren. Siehe hierzu auch [hier](https://pandas.pydata.org/docs/getting_started/intro_tutorials/05_add_columns.html#how-to-create-new-columns-derived-from-existing-columns)
 
 > **Übung: Excel-File einlesen, bearbeiten und wieder speichern**
 > 
