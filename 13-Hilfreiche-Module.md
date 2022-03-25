@@ -35,14 +35,14 @@ Damit wird mit nur einer einzelnen Anweisung die Multiplikation und Addition fü
 > **Übung: Excel-File einlesen, bearbeiten und wieder speichern**
 > 
 > `DataFrameFilter.py`
-> 1. Lies die Datei `../resources/Zufallskoordinaten_WGS84.xlsx` (https://raw.githubusercontent.com/hansmannj/py-tutorial/master/resources/Koordinaten_WGS84.xlsx) ein.
+> 1. Lies die Datei `../resources/Zufallskoordinaten_WGS84.xlsx` (https://raw.githubusercontent.com/hansmannj/py-tutorial/master/resources/Zufallskoordinaten_WGS84.xlsx) ein.
 > 2. Speichere dann in einer neuen Datei `Koordinaten_gefiltert.xlsx` nur eine Untermenge der Koordinaten ab. Beispielsweise kannst Du diejenigen Koordinaten herausfiltern, deren Z-Wert > 1000  und < 2000 ist.
 > 3. Zeige dem User an, wieviele Prozent der ursprünglichen Daten innerhalb des von Dir gewählten Z-Werte Intervalls liegen. Man kann z.B. mit `df.shape` die Dimensionen des DataFrames abfragen.
 > 
 > Tipp: Im [pandas-Tutorial](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html) findest Du Lösungen zu einer ähnlichen Fragestellung, lasse Dich inspirieren. Auch ein Blick in den [User Guide](https://pandas.pydata.org/docs/user_guide/index.html) lohnt sich. Lasse Dich nicht entmutigen, `pandas` ist ein sehr umfangreiches Tool und wir brauchen hier nur einen Bruchteil davon. Viele der von `pandas` gelieferten Funktionen haben eine grosse Anzahl an möglichen Parametern. Meist sind aber nur wenige davon obligatorisch und die vielen Optionen, die es gibt, brauchen wir im Moment noch nicht.
 
 # Folium
-Mit `folium` [hier geht's zur Dokumentation](https://python-visualization.github.io/folium/) kann man mit recht wenig Aufwand interaktive Karten erzeugen. Beispielsweise kann man Geodaten, die in Python bearbeitet wurden, auf einer Karte darstellen.
+Mit `folium` [(hier geht's zur Dokumentation)](https://python-visualization.github.io/folium/) kann man mit recht wenig Aufwand interaktive Karten erzeugen. Beispielsweise kann man Geodaten, die in Python bearbeitet wurden, auf einer Karte darstellen.
 Mit wenigen Zeilen kann man eine interaktive Karte erstellen und als .html-File exportieren. Diese kann man dann in einem Browser öffnen.
 
 ```python
