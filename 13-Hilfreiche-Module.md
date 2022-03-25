@@ -73,7 +73,7 @@ Es öffnet sich dann automatisch ein Browserfenster und zeigt den Inhalt des Ver
 > 
 > * Eine Funktion bekommt eine vorgegebene Anzahl an Punkten `n`, die auf der Linie liegen sollen, sowie die X- und Y-Koordinaten des Start- und den Endpunkts übergeben. Sie ermittelt für diese `n` Punkte jeweils die Z-Koordinate. Hierzu gibt es sicher auch einen [Web-Service von swisstopo](https://api3.geo.admin.ch/services/sdiservices.html), Du erinnerst Dich?
 > 
->    **Bitte `n` nicht zu gross wählen, damit es nicht zuviele Requests gibt**
+>    **Bitte `n` nicht zu gross wählen, damit es nicht zuviele Requests gibt.**
 > Idealerweise liefert die Funkton einen pandas DataFrame zurück, indem die X, Y und Z-Werte gespeichert sind.
 > * Findest Du eine einfache Möglichkeit, das Höhenprofil entlang der Profillinie 8-fach überhöht zu plotten und in eine Datei zu speichern?
 > * Anschliessend möchten wir gern die Profillinie in eine `folium`-Karte plotten. Geht das mit den aktuellen Koordinaten gut? Oder wäre es einfacher, die Koordinaten zu transformieren? Tipp: Falls Du zeilenweise über den DataFrame iterieren möchtest, um beispielsweise einen swisstopo-Service zu nutzen, der Koordinaten transformiert, schaue Dir in der pandas Dokumentation `.iterrows()` an.
