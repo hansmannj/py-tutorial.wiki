@@ -77,5 +77,5 @@ Es öffnet sich dann automatisch ein Browserfenster und zeigt den Inhalt des Ver
 > Idealerweise liefert die Funkton einen pandas DataFrame zurück, indem die X, Y und Z-Werte gespeichert sind.
 > * Findest Du eine einfache Möglichkeit, das Höhenprofil entlang der Profillinie 8-fach überhöht zu plotten und in eine Datei zu speichern?
 > * Anschliessend möchten wir gern die Profillinie in eine `folium`-Karte plotten. Geht das mit den aktuellen Koordinaten gut? Oder wäre es einfacher, die Koordinaten zu transformieren? Tipp: Falls Du zeilenweise über den DataFrame iterieren möchtest, um beispielsweise einen swisstopo-Service zu nutzen, der Koordinaten transformiert, schaue Dir in der pandas Dokumentation `.iterrows()` an.
-> * Mit `.iterrows()` kannst Du auch wieder über den DataFrame mit den Transformierten Koordinaten iterieren, um sie beispielsweise mit `folium.CircleMarker(.....).add_to(....)` Deiner Karte hinzuzufügen.
+> * Mit `.iterrows()` kannst Du auch wieder über den DataFrame mit den transformierten Koordinaten iterieren, um sie beispielsweise mit `folium.CircleMarker(.....).add_to(....)` Deiner Karte hinzuzufügen.
 > 
