@@ -33,6 +33,7 @@ df['X neu'] = df['X'] * 2 + 1000
 Damit wird mit nur einer einzelnen Anweisung die Multiplikation und Addition für alle X-Werte vorgenommen. Man braucht dazu also nicht mit einer Schleife über alle Werte zu iterieren.
 
 > **Übung: Excel-File einlesen, bearbeiten und wieder speichern**
+> 
 > `DataFrameFilter.py`
 > 1. Lies die Datei `../resources/Zufallskoordinaten_WGS84.xlsx` (https://raw.githubusercontent.com/hansmannj/py-tutorial/master/resources/Koordinaten_WGS84.xlsx) ein.
 > 2. Speichere dann in einer neuen Datei `Koordinaten_gefiltert.xlsx` nur eine Untermenge der Koordinaten ab. Beispielsweise kannst Du diejenigen Koordinaten herausfiltern, deren Z-Wert > 1000  und < 2000 ist.
@@ -65,13 +66,16 @@ jupyter notebook
 Es öffnet sich dann automatisch ein Browserfenster und zeigt den Inhalt des Verzeichnisses an, in dem man den obigen Befehl ausgeführt hat. In diesem Browserfenster kann man dann ein neues Notebook erstellen. Einzelne Code-Zellen kann man mit `<Shift> + <Enter>` ausführen.
 
 > **Übung: Profillinie von Bern nach Locarno**
+> 
 > `profillinie.py`
+> 
 > In dieser Übung kannst Du vieles von dem einsetzen, das Du in den letzten Tagen gelernt hast. Es geht darum, ein Höhenprofil auf einer Linie zwischen `Bern (2598633.75, 1200386.75)` und `Locarno (2711536, 1113566.625)` zu erstellen und zu plotten. Hierzu kannst Du wie folgt vorgehen:
 > 
-> * Eine Funktion bekommt eine vorgegebene Anzahl an Punkten `n`, die auf der Linie liegen sollen, sowie die X- und Y-Koordinaten des Start- und den Endpunkts übergeben. Sie ermittelt für diese `n` Punkte jeweils die Z-Koordinate. Hierzu gibt es sicher auch einen Web-Service von swisstopo, Du erinnerst Dich? [https://api3.geo.admin.ch/services/sdiservices.html](https://api3.geo.admin.ch/services/sdiservices.html). **Bitte `n` nicht zu gross wählen, damit es nicht zuviele Requests gibt**
+> * Eine Funktion bekommt eine vorgegebene Anzahl an Punkten `n`, die auf der Linie liegen sollen, sowie die X- und Y-Koordinaten des Start- und den Endpunkts übergeben. Sie ermittelt für diese `n` Punkte jeweils die Z-Koordinate. Hierzu gibt es sicher auch einen [Web-Service von swisstopo]((https://api3.geo.admin.ch/services/sdiservices.html)), Du erinnerst Dich?
 > 
+>    **Bitte `n` nicht zu gross wählen, damit es nicht zuviele Requests gibt**
 > Idealerweise liefert die Funkton einen pandas DataFrame zurück, indem die X, Y und Z-Werte gespeichert sind.
 > * Findest Du eine einfache Möglichkeit, das Höhenprofil entlang der Profillinie 8-fach überhöht zu plotten und in eine Datei zu speichern?
 > * Anschliessend möchten wir gern die Profillinie in eine `folium`-Karte plotten. Geht das mit den aktuellen Koordinaten gut? Oder wäre es einfacher, die Koordinaten zu transformieren? Tipp: Falls Du zeilenweise über den DataFrame iterieren möchtest, um beispielsweise einen swisstopo-Service zu nutzen, der Koordinaten transformiert, schaue Dir in der pandas Dokumentation `.iterrows()` an.
-> * Mit `.iterrows()` kannst Du auch wieder über den DataFrame mit den Transformierten Koordinaten iterieren, um sie beispielsweise mit `folium.CircleMarker(.....).att_to(....)` Deiner Karte hinzuzufügen.
+> * Mit `.iterrows()` kannst Du auch wieder über den DataFrame mit den Transformierten Koordinaten iterieren, um sie beispielsweise mit `folium.CircleMarker(.....).add_to(....)` Deiner Karte hinzuzufügen.
 > 
