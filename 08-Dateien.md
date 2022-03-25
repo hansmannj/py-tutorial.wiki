@@ -42,24 +42,3 @@ _In die allererste Zeile des Scripts exakt folgende Zeile einfügen:_
 > - Mit `.split(" ")` können Vor- und Nachname in eine Liste mit zwei Einträgen aufgeteilt werden, die nachher über ihren Index `[]` angesprochen werden können.
 >- `with open` mit dem Parameterwert `"w"` öffnet einen Schreibzugriff (**w**rite) auf eine Datei. Eine bestehende Datei wird überschrieben, eine neue automatisch angelegt.
 > - Verwende `write()` oder `writelines()` um die Zeilen in das Textfile zu schreiben. Denke an die Zeilenumbrüche `\n`.
-
-# Exkurs: Daten aus Excel oder aus .csv-Files importieren
-In Eurem Arbeitsalltag werdet Ihr sicher öfter in die Situation kommen, Daten z.B. aus Excel-Tabellen oder .csv-Files in ein Python-Script importieren, analysieren oder bearbeiten zu wollen. Hierzu (und zu sehr vielen anderen Aufgaben auch!) stellt das Tool [pandas](https://pandas.pydata.org) ein paar nützliche Dinge bereit.
-Das Einlesen von Daten aus einer Excel-Tabelle (z.B. `Koordinaten.xlsx`) ist sehr einfach:
-```python
-import pandas as pd
-
-df = pd.read_excel("Koordinaten.xlsx")
-```
-Im obigen Beispiel kann man `import ... as ...` verwenden, damit man nicht jedesmal den vollen Modulnamen im Code tippen muss, sondern die abgekürzte Variante (sozusagen ein alias), die man hinter dem `as` frei definieren kann.
-Das `df` in dem Beispiel oben ist ein [pandas.DataFrame](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html), der die Daten aus der eingelesenen Excel-Tabelle enthält. Mit diesen können wir jetzt in Python weiterarbeiten und sie sogar wieder in ein Excel-File schreiben:
-```python
-df.to_excel('Koordinaten_bearbeitet.xlsx')
-```
-Das Einlesen aus einer .csv-Datei und auch das Schreiben von Daten in eine .csv-Datei geht ganz ähnlich:
-```python
-df = pd.read_csv('data.csv') # einlesen
-df.to_csv('data_bearbeitet.csv') # schreiben
-```
-
-(weitere Details/Beispiele/Aufgaben zum Arbeiten mit diesen DataFrames folgen bald)
