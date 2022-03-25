@@ -332,6 +332,8 @@ Man kann es verwenden, um z.B. darin Zeichnungen zu erstellen. Mit einem `canvas
 > * Mache Dich ein wenig mit der Dokumentation von `canvas` widgets vertraut.
 > * Erinnerst Du Dich noch daran, wie wir bestimmte Events verwenden können, mit `bind()`, um damit bestimmte Funktionen auszuführen? Nützliche Events für ein Malprogramm sind beispielsweise `<Button-1>` für die linken Maustaste, oder auch `<B1-Motion>`. Letzteres ist sozusagen ein Dragging, also die Bewegung des Mauszeigers, während die linke Maustaste gedrückt ist. 
 > * Die Koordinaten von der Stelle, an dem ein Event (also z.B. ein Mausklick) ausgelöst wurde, erhält man mit `event.x` bzw. `event.y`
-> * Es gibt nützliche vordefinierte Dialoge, um beispielsweise eine Farbe auszuwählen (`from tkinter.colorchooser import askcolor`) oder eine Datei zu speichern (`from tkinter.filedialog import asksaveasfile`).
+> * Es gibt nützliche vordefinierte Dialoge, um beispielsweise eine Farbe auszuwählen (`from tkinter.colorchooser import askcolor`).
+> Hier erhält man als Rückgabewert vom Dialog ein Tupel mit zwei Werten: Die gewählte Farbe als RGB oder in hexadezimaler Repräsentation. Wir können den zweiten Wert (Index=1!) verwenden, um die Linienfarbe zu ändern.
+> * Auch um eine Datei zu speichern gibt es bereits einen fertigen Dialog (`from tkinter.filedialog import asksaveasfile`). Hier ist der Rückgabewert entweder der vom Nutzer gewählte Dateiname, oder `None`, falls auch "Abbrechen" geklickt wurde.
 > * Ein weiteres nützliches widget ist vielleicht für dieses Programm `Scale()`. Das gibt einen Schieberegler, mit dem man beispielsweise die Stiftgrösse/Liniendicke wählen kann. Mit `.get()` kann man den aktuell eingestellten Wert ablesen.
 
