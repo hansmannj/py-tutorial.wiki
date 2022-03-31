@@ -31,7 +31,7 @@ df['X neu'] = df['X'] * 2 + 1000
 ```
 
 Damit wird mit nur einer einzelnen Anweisung die Multiplikation und Addition für alle X-Werte vorgenommen. Man braucht dazu also nicht mit einer Schleife über alle Werte zu iterieren. Siehe hierzu auch [hier](https://pandas.pydata.org/docs/getting_started/intro_tutorials/05_add_columns.html#how-to-create-new-columns-derived-from-existing-columns)
-
+***
 > **Übung: Excel-File einlesen, bearbeiten und wieder speichern**
 > 
 > `DataFrameFilter.py`
@@ -64,7 +64,7 @@ jupyter notebook
 ```
 
 Es öffnet sich dann automatisch ein Browserfenster und zeigt den Inhalt des Verzeichnisses an, in dem man den obigen Befehl ausgeführt hat. In diesem Browserfenster kann man dann ein neues Notebook erstellen. Einzelne Code-Zellen kann man mit `<Shift> + <Enter>` ausführen.
-
+***
 > **Übung: Profillinie von Bern nach Locarno**
 > 
 > `profillinie.py`
