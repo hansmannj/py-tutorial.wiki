@@ -79,10 +79,8 @@ Es öffnet sich dann automatisch ein Browserfenster und zeigt den Inhalt des Ver
 >
 > In dieser Übung kannst Du vieles von dem einsetzen, das Du in den letzten Tagen gelernt hast. Es geht darum, ein Höhenprofil auf einer Linie zwischen `Bern (2598633.75, 1200386.75)` und `Locarno (2711536, 1113566.625)` zu erstellen und zu plotten. Hierzu kannst Du wie folgt vorgehen:
 >
-> 1. Eine Funktion bekommt eine vorgegebene Anzahl an Punkten `n`, die auf der Linie liegen sollen, sowie die X- und Y-Koordinaten des Start- und den Endpunkts übergeben. Sie ermittelt für diese `n` Punkte jeweils die Z-Koordinate. Hierzu gibt es sicher auch einen [Web-Service von swisstopo](https://api3.geo.admin.ch/services/sdiservices.html), Du erinnerst Dich?
->
->    **Bitte `n` nicht zu gross wählen, damit es nicht zuviele Requests gibt.**
->
+> 1. Eine Funktion bekommt eine vorgegebene Anzahl an Punkten `n`, die auf der Linie liegen sollen, sowie die X- und Y-Koordinaten des Start- und den Endpunkts übergeben. Sie ermittelt für diese `n` Punkte jeweils die Z-Koordinate. Hierzu gibt es sicher auch einen [Web-Service von swisstopo](https://api3.geo.admin.ch/services/sdiservices.html), Du erinnerst Dich?  
+> **Bitte `n` nicht zu gross wählen, damit es nicht zuviele Requests gibt.**  
 > Idealerweise liefert die Funkton einen pandas DataFrame zurück, indem die X, Y und Z-Werte gespeichert sind.
 > 2. Findest Du eine einfache Möglichkeit, das Höhenprofil entlang der Profillinie 8-fach überhöht zu plotten und in eine Datei zu speichern?
 > 3. Anschliessend möchten wir gern die Profillinie in eine `folium`-Karte plotten. Geht das mit den aktuellen Koordinaten gut? Oder wäre es einfacher, die Koordinaten zu transformieren?
