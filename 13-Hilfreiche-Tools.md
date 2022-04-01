@@ -37,15 +37,16 @@ df['X neu'] = df['X'] * 2 + 1000
 
 Damit wird mit nur einer einzelnen Anweisung die Multiplikation und Addition für alle X-Werte vorgenommen. Man braucht dazu also nicht mit einer Schleife über alle Werte zu iterieren. Siehe hierzu auch [hier](https://pandas.pydata.org/docs/getting_started/intro_tutorials/05_add_columns.html#how-to-create-new-columns-derived-from-existing-columns)
 ***
-> **Übung: Excel-File einlesen, bearbeiten und wieder speichern**
->
+> **Übung: Excel-File einlesen, bearbeiten und wieder speichern**>
 > `DataFrameFilter.py`
 >
 > 1. Lies die Datei `../resources/Zufallskoordinaten_WGS84.xlsx` (https://raw.githubusercontent.com/hansmannj/py-tutorial/master/resources/Zufallskoordinaten_WGS84.xlsx) ein.
 > 2. Speichere dann in einer neuen Datei `Koordinaten_gefiltert.xlsx` nur eine Untermenge der Koordinaten ab. Beispielsweise kannst Du diejenigen Koordinaten herausfiltern, deren Z-Wert > 1000  und < 2000 ist.
 > 3. Zeige dem User an, wieviele Prozent der ursprünglichen Daten innerhalb des von Dir gewählten Z-Werte Intervalls liegen. Man kann z.B. mit `df.shape` die Dimensionen des DataFrames abfragen.
 >
-> Tipp: Im [pandas-Tutorial](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html) findest Du Lösungen zu einer ähnlichen Fragestellung, lasse Dich inspirieren. Auch ein Blick in den [User Guide](https://pandas.pydata.org/docs/user_guide/index.html) lohnt sich. Lasse Dich nicht entmutigen, `pandas` ist ein sehr umfangreiches Tool und wir brauchen hier nur einen Bruchteil davon. Viele der von `pandas` gelieferten Funktionen haben eine grosse Anzahl an möglichen Parametern. Meist sind aber nur wenige davon obligatorisch und die vielen Optionen, die es gibt, brauchen wir im Moment noch nicht.
+> _Tipp:_
+>
+> Im [pandas-Tutorial](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html) findest Du Lösungen zu einer ähnlichen Fragestellung, lasse Dich inspirieren. Auch ein Blick in den [User Guide](https://pandas.pydata.org/docs/user_guide/index.html) lohnt sich. Lasse Dich nicht entmutigen, `pandas` ist ein sehr umfangreiches Tool und wir brauchen hier nur einen Bruchteil davon. Viele der von `pandas` gelieferten Funktionen haben eine grosse Anzahl an möglichen Parametern. Meist sind aber nur wenige davon obligatorisch und die vielen Optionen, die es gibt, brauchen wir im Moment noch nicht.
 
 ## Folium
 
@@ -73,16 +74,20 @@ jupyter notebook
 
 Es öffnet sich dann automatisch ein Browserfenster und zeigt den Inhalt des Verzeichnisses an, in dem man den obigen Befehl ausgeführt hat. In diesem Browserfenster kann man dann ein neues Notebook erstellen. Einzelne Code-Zellen kann man mit `<Shift> + <Enter>` ausführen.
 ***
-> **Übung: Profillinie von Bern nach Locarno**
->
+> **Übung: Profillinie von Bern nach Locarno**>
 > `profillinie.py`
 >
 > In dieser Übung kannst Du vieles von dem einsetzen, das Du in den letzten Tagen gelernt hast. Es geht darum, ein Höhenprofil auf einer Linie zwischen `Bern (2598633.75, 1200386.75)` und `Locarno (2711536, 1113566.625)` zu erstellen und zu plotten. Hierzu kannst Du wie folgt vorgehen:
 >
-> * Eine Funktion bekommt eine vorgegebene Anzahl an Punkten `n`, die auf der Linie liegen sollen, sowie die X- und Y-Koordinaten des Start- und den Endpunkts übergeben. Sie ermittelt für diese `n` Punkte jeweils die Z-Koordinate. Hierzu gibt es sicher auch einen [Web-Service von swisstopo](https://api3.geo.admin.ch/services/sdiservices.html), Du erinnerst Dich?
+> 1. Eine Funktion bekommt eine vorgegebene Anzahl an Punkten `n`, die auf der Linie liegen sollen, sowie die X- und Y-Koordinaten des Start- und den Endpunkts übergeben. Sie ermittelt für diese `n` Punkte jeweils die Z-Koordinate. Hierzu gibt es sicher auch einen [Web-Service von swisstopo](https://api3.geo.admin.ch/services/sdiservices.html), Du erinnerst Dich?
 >
 >    **Bitte `n` nicht zu gross wählen, damit es nicht zuviele Requests gibt.**
+>
 > Idealerweise liefert die Funkton einen pandas DataFrame zurück, indem die X, Y und Z-Werte gespeichert sind.
-> * Findest Du eine einfache Möglichkeit, das Höhenprofil entlang der Profillinie 8-fach überhöht zu plotten und in eine Datei zu speichern?
-> * Anschliessend möchten wir gern die Profillinie in eine `folium`-Karte plotten. Geht das mit den aktuellen Koordinaten gut? Oder wäre es einfacher, die Koordinaten zu transformieren? Tipp: Falls Du zeilenweise über den DataFrame iterieren möchtest, um beispielsweise einen swisstopo-Service zu nutzen, der Koordinaten transformiert, schaue Dir in der pandas Dokumentation `.iterrows()` an.
+> 2. Findest Du eine einfache Möglichkeit, das Höhenprofil entlang der Profillinie 8-fach überhöht zu plotten und in eine Datei zu speichern?
+> 3. Anschliessend möchten wir gern die Profillinie in eine `folium`-Karte plotten. Geht das mit den aktuellen Koordinaten gut? Oder wäre es einfacher, die Koordinaten zu transformieren?
+>
+> _Tipp:_
+>
+> * Falls Du zeilenweise über den DataFrame iterieren möchtest, um beispielsweise einen swisstopo-Service zu nutzen, der Koordinaten transformiert, schaue Dir in der pandas Dokumentation `.iterrows()` an.
 > * Mit `.iterrows()` kannst Du auch wieder über den DataFrame mit den transformierten Koordinaten iterieren, um sie beispielsweise mit `folium.CircleMarker(.....).add_to(....)` Deiner Karte hinzuzufügen.

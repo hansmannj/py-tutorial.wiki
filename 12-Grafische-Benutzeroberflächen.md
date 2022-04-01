@@ -343,8 +343,13 @@ Ein weiteres Widget, das wir uns bisher noch nicht angeschaut haben, ist das _Ca
 Man kann es verwenden, um z.B. darin Zeichnungen zu erstellen.
 ***
 > **Übung: Simples Malprogramm**
->
 > `pyVinci.py`
+>
+> 1. Erstelle eine GUI mit einem Canvas, das als Zeichenfläche dient.
+> 2. Verwende Button-Widgets, um Dialog-Boxen zu öffnen, mit denen der Nutzer die Stiftfarbe wählen kann oder den Dateinamen festlegen kann, unter dem die Zeichnung gespeichert werden soll
+> 3. Verwende z.B. das Scale-Widget, um den Benutzer die Stiftgrösse wählen zu lassen.
+>
+> _Tipps:_
 >
 > - Mache Dich ein wenig mit der Dokumentation von _Canvas_ widgets vertraut.
 > - Erinnerst Du Dich noch daran, wie wir bestimmte Events verwenden können, mit `bind()`, um damit bestimmte Funktionen auszuführen? Nützliche Events für ein Malprogramm sind beispielsweise `<Button-1>` für die linken Maustaste, oder auch `<B1-Motion>`. Letzteres ist sozusagen ein Dragging, also die Bewegung des Mauszeigers, während die linke Maustaste gedrückt ist. 
