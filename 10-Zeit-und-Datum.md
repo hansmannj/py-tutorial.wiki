@@ -1,3 +1,5 @@
+# Zeit und Datum
+
 Zeit und Datum bilden eigene Datentypen, mit denen wir ganz spezifische Berechnungen anstellen können.  
 Dazu wird die Standardfunktionalität von Python mit dem Modul `time` erweitert.  
 
@@ -5,19 +7,23 @@ Dazu wird die Standardfunktionalität von Python mit dem Modul `time` erweitert.
 _Python enthält weitere Module für Datum und Zeit, wie `datetime` oder `calendar`. Für uns reicht aber vorerst `time`._
 ***
 
-# The Epoch
+## The Epoch
+
 Berechnungen mit Zeit und Datum können sehr kompliziert sein. In vielen Programmiersprachen hat man sich deshalb darauf geeinigt, einen Zeitpunkt anhand der verstrichenen Sekunden seit dem 1. Januar 1970 (**since the Epoch**) anzugeben.  
 Auf diese Weise lassen sich verschiedene Zeiten und Zeitdifferenzen am einfachsten berechnen.  
 
-# Zeit-Tupel
+## Zeit-Tupel
+
 In Python gibt es zudem das Zeit-Tupel, das immer aus den folgenden neun Elementen besteht:
+
 - die ersten drei Elemente (0 bis 2) liefern Jahr, Monat und Tag
 - die nächsten drei Elemente (3 bis 5) liefern Stunde, Minute und Sekunde
 - das nächste Element (6) stellt den Wochentag von 0 bis 6 bereit.
 - die laufende Nummer des Tages innerhalb eines Jahres wird von Element 7 geliefert.
 - Informationen über den Status der Sommerzeit liefert das letzte Element 8.
 
-# Berechnungen
+## Berechnungen
+
 Wenn wir die Konvertierung zwischen Zeit-Tupel und Sekunden seit 1970 beherrschen, können wir umfangreiche Zeitberechnungen vornehmen.  
 Dank spezieller Funktionen können wir Zeiten auch von und nach Text konvertieren.
 
@@ -55,6 +61,6 @@ Ausführliche Übersicht: https://docs.python.org/3/library/time.html
 > `geburtstag.py`
 >
 > Schreibe ein Programm mit interaktiver Benutzereingabe, das folgende Fragen beantwortet:
+>
 > - An welchem Wochentag wurdest du geboren?
 > - An welchem Wochentag feierst du deinen 30. Geburtstag?
-

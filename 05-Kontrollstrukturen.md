@@ -1,6 +1,9 @@
+# Kontrollstrukturen
+
 Mit Kontrollstrukturen wird der Programmablauf über Wiederholungen und Verzweigungen gesteuert.
 
-# Wiederholungen
+## Wiederholungen
+
 Schleifen (_loops_) erlauben, Listen effizient abzuarbeiten. Beim sogenannten Iterieren wird eine bestimmte Operation **für jedes Element in einer Liste einmal** ausgeführt.
 
 ```python
@@ -17,7 +20,8 @@ _Den eingerückten Codeabschnitt nennt man **Anweisungsblock**. Dieser ist immer
 _Python ist hier sehr strikt und verzeiht es nicht, wenn diese Regel nicht eingehalten wird. Zum Glück unterstützt uns hier die IDE._
 ***
 
-## `for`-Schleifen
+### `for`-Schleifen
+
 Das Beispiel oben nennt man `for`-Schleife, da der Schleifendurchlauf **für eine bestimmte Anzahl Elemente** ausgeführt wird.  
 Die Anzahl Elemente ergibt sich aus der Listenlänge.
 
@@ -28,6 +32,7 @@ Die Anzahl Elemente ergibt sich aus der Listenlänge.
 > - Nutze z.B. `'X' * 2` um das X zu vervielfachen
 > - Falls benötigt, ist `\n` ein Zeilenumbruch
 > - Versuche, die Höhe der Pyramiden über eine Variable festzulegen
+>
 > ```
 > X
 > XX
@@ -35,6 +40,7 @@ Die Anzahl Elemente ergibt sich aus der Listenlänge.
 > XXXX
 > XXXXX
 > ```
+>
 > ```
 >     X
 >    XX
@@ -42,7 +48,7 @@ Die Anzahl Elemente ergibt sich aus der Listenlänge.
 >  XXXX
 > XXXXX
 > ```
-> 
+>
 > ```
 >     X
 >    XXX
@@ -50,21 +56,26 @@ Die Anzahl Elemente ergibt sich aus der Listenlänge.
 >  XXXXXXX
 > XXXXXXXXX
 > ```
+
 ***
 > **Übung: Schachbrett**  
 > `schach.py`
+>
 > * Versuche, die Bezeichnung der einzelnen Felder eines Schachbretts auf dem Bildschirm anzuzeigen
 >
-> _Achtung:_  
+> _Achtung:_ 
+>  
 > - Die Spalten sind alphabetisch **auf**steigend von `a` bis `h`
 > - Die Zeilen sind numerisch **ab**steigend von `8` bis `1`
 >
 > _Tipp:_  
+>
 > - alle Buchstaben des Alphabets erhältst du z.B. so:
 > `abc = string.ascii_lowercase`
 > - nutze z.B. `sorted` mit `reverse=True` für absteigende Sortierung
-> 
+>
 > _Beispiel:_  
+> 
 > ```
 > a8 b8 c8 d8 e8 f8 g8 h8 
 > a7 b7 c7 d7 e7 f7 g7 h7
@@ -74,6 +85,8 @@ Die Anzahl Elemente ergibt sich aus der Listenlänge.
 > a3 b3 c3 d3 e3 f3 g3 h3
 > a2 b2 c2 d2 e2 f2 g2 h2
 > a1 b1 c1 d1 e1 f1 g1 h1
+> ```
+>
 ***
 > **Übung: Summe**  
 > `summe.py`
@@ -83,7 +96,8 @@ Die Anzahl Elemente ergibt sich aus der Listenlänge.
 > _Tipp_:  
 > Innerhalb eines Anweisungsblocks können wir auf Variablen von ausserhalb des Blocks zugreifen und diese verändern. Dazu wird eine Variable vor dem Block initialisiert (z.B. `summe = 0`) und dieser Wert bei jedem Schleifendurchlauf um die aktuelle Zahl erhöht.
 
-## `while`-Schleife
+### `while`-Schleife
+
 Häufig gibt es auch den Fall, dass wir zu Beginn nicht genau wissen, wie oft eine Anweisung ausgeführt werden soll. Die Anzahl Durchläufe hängt dann von einer Bedingung ab.
 
 ```python
@@ -101,10 +115,12 @@ _`while`-Schleifen sind sehr anfällig für Programmierfehler. Wenn nämlich das
 Abgebrochen werden kann eine Endlos-Schleife mit `Ctrl+C`._
 ***
 
-# Verzweigungen
+## Verzweigungen
+
 Die Prüfung, ob eine Bedingung erfüllt ist oder nicht, ist einer der wichtigsten Mechanismen bei der Programmierung. Damit werden die Weichen gestellt, was das Programm unter gewissen Umständen tun soll.  
 
-Verzweigungen werden mit `if`, `elif` und `else` gesteuert. Es ist erlaubt, dass `if` alleine steht und keine weiteren Prüfungen stattfinden sollen. Beliebig viele alternative Bedingungen können mit `elif` geprüft werden. Falls bis dahin noch keine der Bedingungen erfüllt wurde, wird der Anweisungsblock nach `else` ausgeführt. 
+Verzweigungen werden mit `if`, `elif` und `else` gesteuert. Es ist erlaubt, dass `if` alleine steht und keine weiteren Prüfungen stattfinden sollen. Beliebig viele alternative Bedingungen können mit `elif` geprüft werden. Falls bis dahin noch keine der Bedingungen erfüllt wurde, wird der Anweisungsblock nach `else` ausgeführt.
+
 ```python
 for zahl in range(10):
     if zahl == 3:
@@ -120,7 +136,8 @@ for zahl in range(10):
 `range(10)` ist eine Kurzschreibweise für eine Liste `[0,1,2,3,4,5,6,7,8,9]`. Auch hier gilt wieder: Die Nummerierung beginnt bei `0`, dafür ist die `10` nicht inklusive.  
 Im Gegensatz zur Initialisierung einer Variablen `=` besteht der Vergleichsoperator aus zwei Gleichheitszeichen `==`.
 
-# Vergleichsoperatoren
+## Vergleichsoperatoren
+
 Neben dem ist-gleich-Operator gibt es zahlreiche weitere Vergleichsoperatoren:  
 
 | Operator | Bedeutung | Beispiel |
@@ -141,7 +158,7 @@ Artverwandt sind spezielle Funktionen, die als Resultat einen Boolean zurückgeb
 | :---: | :---: | :---: |
 | `.startswith()` | String beginnt mit | `"Hello".startswith("h")` |
 | `.endswith()` | String endet mit | `"World".endwith("d")` |
-	
+
 Die verschiedenen Vergleichsoperatoren lassen sich beliebig kombinieren oder negieren. Dazu werden die Befehle `and`, `or` und `not` verwendet. Einzelne Bedingungen können mit Klammern gruppiert werden.
 
 Bei einer Kombination von Schleifen und Bedingungen kann der Schleifendurchlauf mit dem Befehl `break` aktiv unterbrochen werden.  
@@ -158,4 +175,3 @@ print("Schleife fertig")
 ```
 
 Artverwandt ist der Befehl `continue`. Damit werden allfällige restliche Befehle im Anweisungsblock übersprungen, und die Schleife startet mit dem nächsten Element von vorne neu.  
-

@@ -1,9 +1,13 @@
-# Dienste
+# Web
+
+## Dienste
+
 Im Internet finden sich unendlich viele Daten und Dienste, die wir downloaden oder anzapfen können, um eine bestimmte Anforderung zu lösen.  
 
 In der GIS-Welt müssen z.B. häufig Koordinaten von einem System in ein anderes umgerechnet werden. Den Algorithmus zur Transformation müssen wir nicht selber entwickeln, sondern können dazu einen Dienst im Internet nutzen.  
 
-# Requests
+## Requests
+
 Die swisstopo stellt z.B. einen Dienst (Service) zur Verfügung, mit dem solche Koordinatentransformationen vorgenommen werden können.
 https://www.swisstopo.admin.ch/de/karten-daten-online/calculation-services/m2m.html  
 
@@ -50,26 +54,30 @@ result = response.json()
 print(result["easting"])
 print(result["northing"])
 ```
+
 ***
 _Auch beim Ausführen des Skriptes kann es innerhalb des Bundesnetzes zu Problemen kommen._  
 _Die Übungsleitung kann euch auch hier gerne helfen._
 ***
 
-
 > **Übung: Koordinatentransformation**  
 > `koordinaten.py`
 >
-> Das Gebäude von swisstopo hat die WGS84-Koordinaten 46.928°N 7.452°E. Unser Schulungsgebäude liegt bei der LV03-Koordinate 600050m 198760m.  
+> Das Gebäude von swisstopo hat die WGS84-Koordinaten 46.928°N 7.452°E. Unser Schulungsgebäude liegt bei der LV03-Koordinate 600050m 198760m.
+>
 > - Wie weit sind die beiden Gebäude (Luftlinie) voneinander entfernt?
 > - Runde das Resultat auf 10m genau
-> 
+>
 > _Tipps:_
+>
 > - gehe schrittweise vor
 > - programmiere zuerst die Transformation
 > - berechne danach die Distanz (Pythagoras)
+>
 ***
 > **Übung: Webdienste BGDI**  
 > `adresse.py`
+>
 > 1. Studiere die Dokumentation zu den Webdiensten der Bundes-Geodateninfrastruktur.  
 > https://api3.geo.admin.ch/services/sdiservices.html#search  
 > 2. Versuche zu einer beliebigen Adresse die Koordinaten zu erhalten.  

@@ -1,6 +1,9 @@
+# Collections
+
 Ein Hauptzweck von Programmierung ist es, wiederkehrende Aufgaben automatisiert ausführen. Dazu ist es nützlich, wenn wir diese Aufgaben zuerst auflisten und dann der Reihe nach abarbeiten.
 
-# List
+## List
+
 Eine Liste (`array` oder `list`) ist immer mit zwei **eckigen Klammern** gekennzeichnet. Sie kann eine beliebige Anzahl an Einträgen (**elements**) enthalten, die sich dynamisch verändern lassen.
 
 ```python
@@ -8,6 +11,7 @@ woche = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag']
 ```
 
 Auch für Listen gibt es zahlreiche mögliche Operationen. In der Liste ``woche`` fehlen der Samstag und der Sonntag. Im Beispiel sehen wir dies sofort, doch in einem grösseren Skript ist es manchmal sinnvoll zu prüfen, ob ein bestimmtes Element in einem Array vorhanden ist:
+
 ```python
 'Sonntag' in woche
 ```
@@ -65,8 +69,10 @@ einkaufsliste[1:5]
 
 Weil das erste Element der Liste den Index 0 hat, ist das zweite im obigen Beispiel also unter dem Index 1 zu finden. Bei einer Range-Abfrage wird der Eintrag mit dem letzten Index in den eckigen Klammern (hier also der Index 5, also die Ruebli) NICHT mit zurückgegeben.
 
-# Set
+## Set
+
 Eine Liste kann mehrere identische Elemente haben. Die einfachste Möglichkeit, Duplikate aus einer Liste zu entfernen, ist sie in ein Set umzuwandeln. Ein Set ist im Gegensatz zu einer Liste weniger dynamisch und lässt keine doppelten Einträge zu.
+
 ```python
 lt = set(lt)
 ```
@@ -85,16 +91,19 @@ set('Landestopografie') ^ set('swisstopo')  # nur in einem der beiden Begriffe
 len(set('Landestopografie') | set('swisstopo'))  # Anzahl verschiedener Buchstaben insgesamt
 ```
 
-# Tupel
+## Tupel
+
 Ein Tupel ist eine **unveränderliche** Liste mit einer fixen Anzahl an Elementen. Sinnvoll ist dies z.B., wenn wir die Koordinaten eines Punktes in einer Liste – oder eben in einem Tupel – speichern wollen:
 
 ```python
 bern2d = (600000, 200000)
 bern3d = (600000, 200000, 500)
 ```
+
 Tupeln werden wir auch bei der Berechnung von Zeiten und Daten wieder begegnen.
 
-# Dictionary
+## Dictionary
+
 Dictionaries sind tatsächlich so etwas wie Nachschlagewerke: Wird nach einem bestimmten Schlüsselwort (**key**) gefragt, erhält man den dafür hinterlegten Wert (**value**) zurück.  
 Dictionaries werden mit **geschwungenen Klammern** gekennzeichnet. Key und Value werden mit einem Doppelpunkt getrennt.
 

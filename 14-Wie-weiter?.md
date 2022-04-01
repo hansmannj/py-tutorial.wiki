@@ -1,3 +1,5 @@
+# Wie weiter?
+
 Falls nun die Freude am Programmieren geweckt wurde, was ich sehr hoffe, und du weitere Informationen zu spannenden Möglichkeiten, Techniken,
 "best practices" usw. suchst, sammle ich hier ein paar nützliche Links. Die Liste ist noch in Entstehung, Vorschläge sind willkommen. Sie erhebt nicht den Anspruch auf Vollständigkeit ;-)
 

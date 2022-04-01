@@ -1,12 +1,15 @@
-# Python
+# Einleitung
+
+## Python
+
 Python ist eine einfach zu lernende, aber mächtige Programmiersprache mit einer eleganten Syntax. Als **interpretierte Sprache** ist sie sowohl für Skripte als auch für die Erweiterung von anpassbaren Applikationen hervorragend geeignet.
 Die aktuelle Version für Windows findet man hier: [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/) (für den Kurs verwenden wir die neuste "Stable Release", dort auf "Download Windows Installer (64-bit)" klicken).
 
 ***
-_Dieses Tutorial behandelt Python in der Version 3.9. Einzelne Beispiele, insbesondere jene aus Kapitel Grafische Benutzeroberflächen sind nicht mit älteren Versionen (2.7.x) kompatibel._ 
+_Dieses Tutorial behandelt Python in der Version 3.9. Einzelne Beispiele, insbesondere jene aus Kapitel Grafische Benutzeroberflächen sind nicht mit älteren Versionen (2.7.x) kompatibel._
 ***
 
-# Prozesse 
+## Prozesse
 
 Programmieren ist nichts anderes, als einen Arbeitsablauf (**Prozess**) aufzuschreiben. Ein Prozess ist eine Menge an Schritten, denen du folgen musst, um eine Aufgabe auszuführen.
 Ohne einen Ablaufplan können Computer keine Aufgaben ausführen. Als Programmierer musst du dem Computer sagen, welche Schritte er ausführen soll, in welcher Reihenfolge und wie oft er sie ausführen soll, und du musst ihn auf alle Ausnahmen, die auftreten und zu einem Fehler führen können, vorbereiten. Alle diese Informationen sind in einem Programm (Software, Skript, App, Anwendung) beschrieben.
@@ -16,18 +19,19 @@ _Ein Programm ist ein festgeschriebener Arbeitsablauf, den du verwendest, um dem
 Legen wir los und sagen unserem Computer, was er zu tun hat._
 ***
 
-# Die Kommandozeile
+## Die Kommandozeile
+
 In der Einleitung stand, dass Python eine interpretierte Sprache ist. Dies bedeutet, dass der geschriebene Programmcode nicht zuerst in unleserlichen binären Computercode (`001011001010`) übersetzt (kompiliert) werden muss, sondern dass der menschenlesbare Code direkt ausgeführt (interpretiert) wird. Python unterscheidet sich dadurch von anderen Programmiersprachen wie z.B. Java oder C#.
 
 > **Übung: Erste Schritte**  
-> 
+>
 > Suche im Windows-Startmenu nach _Python command line_ und starte die Kommandozeile.  
 > ![startmenu](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/startmenu.png)
 > ![commandline](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/commandline.png)
-> 
+>
 > Nun können wir unsere Anweisungen in Textform eingeben.
 > Tippe nacheinander folgende Befehle ein, bestätige jeweils mit Enter.
-> 
+>
 > `'hello world'`  
 > `1234`  
 > `1 + 2 + 3 + 4`  
@@ -54,8 +58,3 @@ In der Einleitung stand, dass Python eine interpretierte Sprache ist. Dies bedeu
 > `3/2.0`  
 > `3/0`  
 > Mit dem Befehl `exit()` kannst du die Kommandozeile schliessen.
-
-
-
-
-

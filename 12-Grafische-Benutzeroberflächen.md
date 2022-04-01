@@ -1,3 +1,5 @@
+# Grafische Benutzeroberflächen
+
 Wer bis hierhin durchgehalten und die vermittelten Inhalte mehr oder weniger begriffen hat, versteht nun die Grundlagen des Programmierens.  
 In diesem Kapitel geht es nun darum, den möglicherweise komplizierten Programmiercode hinter einer schönen Fassade (**GUI** = Graphical User interface) zu verbergen.
 
@@ -6,7 +8,8 @@ _Zu Mensch-Maschinen-Interaktionen bestehen zahlreiche Philosophien, Konzepte, *
 _Da wir hier in einem Programmier- und nicht in einem Designerkurs sind, werden wir uns eher in der Region der technischen Umsetzung bewegen. Eine ansprechende grafische Gestaltung kann danach immer noch erfolgen._
 ***
 
-# Das Hauptfenster
+## Das Hauptfenster
+
 In diesem Kurs nutzen wird das Modul `tkinter`, das bei jeder Pythoninstallation bereits standardmässig installiert ist.  
 Mit ein paar wenigen Zeilen Code steht dann auch schon das Grundgerüst für unser Programm.
 
@@ -37,9 +40,11 @@ Gui()
 
 Lasst euch durch die ominöse `class`-Definition, das `__init__` und dieses `self` nicht beirren. Wir werden später sehen, wofür das gut sein kann.  
 So viel sei verraten, wir begeben uns jetzt allmählich in die Tiefen der Objektorientierten Programmierung.
- 
-# Widgets
+
+## Widgets
+
 Ins Hauptfenster können nun verschiedene so genannte **Widgets** (Buttons, Labels, Eingabefelder, Checkboxes etc.) gepackt werden.
+
 ```python
 # -*- coding: utf-8 -*-
 
@@ -78,6 +83,7 @@ class Widgets:
 # Programm ausführen
 Widgets()
 ```
+
 ![widgets](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/widgets.png)
 
 ***
@@ -96,7 +102,8 @@ _Komplexere Layouts sind mit dem `grid`-Pattern möglich, wir beschränken uns a
 > 2. Packe hintereinander vier Label-Widgets mit absteigender Schriftgrösse (z.B. 100, 80, 60, 40) hinein
 > 3. Setzte als Text für jedes der vier Labels drei zufällige Grossbuchstaben
 >
-> _Tipp:_  
+> _Tipp:_
+>
 > - Das ganze Alphabet als Liste erhälst du z.B. so:  
 > `abc = string.ascii_uppercase`
 > - Das Label-Widget eine Eigenschaft für die Schriftart, die über den Parameter `font` gesteuert werden kann:  
@@ -104,14 +111,16 @@ _Komplexere Layouts sind mit dem `grid`-Pattern möglich, wir beschränken uns a
 >
 > _Beispiel:_  
 > ![sehtest](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/visual.png)
- 
-# Form vs. Funktionalität
+
+## Form vs. Funktionalität
+
 Widgets dienen hauptsächlich der Benutzerinteraktion. Wir müssen also lernen, wie wir den Zustand und/oder die Eigenschaften eines Widgets je nach Interaktion abgreifen und/oder manipulieren können.  
 
 Wir beginnen also damit, Darstellung und Funktionalität zu kombinieren. 
 Um die Übersicht zu behalten versuchen wir, im Code die Teile für Form von den Teilen für Funktionalität zu trennen.  
 
-# Objektorientierte Programmierung
+## Objektorientierte Programmierung
+
 Wie schon erwähnt, ist eine Klasse (`class`) ein Bauplan, hier der Bauplan für unser Programm mit GUI.  
 Die erste Methode in einer Klasse heisst immer `__init__`. Dies ist der so genannte **Kontruktor**, der die allerwichtigsten Angaben des Bauplans erhält.  
 
@@ -165,27 +174,28 @@ _Es ist aber niemand böse, wenn diese Begriffe gleichwertig verwendet werden._
 
 > **Übung: Sehtest mit refresh**  
 > `sehtest_refresh.py`
-> 
+>
 > 1. Kopiere dein Skript `sehtest.py` und speichere es unter `sehtest_refresh.py`.
 > 2. Erweitere das neue Skript nun durch einen Button, bei dessen Betätigung neue Zufallsbuchstaben angezeigt werden.
 > 3. Versuche Darstellung (im Konstruktor `__init__`) und Logik (z.B. in der Methode `refresh`) zu trennen
+>
 ***
 > **Übung: Lichtschalter**  
 > `lichtschalter.py`
-> 
-> Programmiere eine kleine Applikation, die einen Lichtschalter simuliert, indem nach Betätigung eines Buttons z.B. Hintergrundfarbe oder Text hin- und her wechseln.   
-> 
+>
+> Programmiere eine kleine Applikation, die einen Lichtschalter simuliert, indem nach Betätigung eines Buttons z.B. Hintergrundfarbe oder Text hin- und her wechseln.
+>
 > _Tipp:_  
 > Den Zustand on/off wirst du vermutlich als Boolean in einer Variablen speichern wollen. Einen Boolean ins Gegenteil umwandeln geht so:  
 > `is_on = not is_on`
-
 >
 > _Beispiel:_  
 > ![off](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/light_off.png) 
 >
 > ![on](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/light_on.png)
 
-# Events
+## Events
+
 Ein Event wird üblicherweise durch den Benutzer ausgelöst, wenn er z.B. mit der Maus einen Button klickt, eine bestimmte Tastenkombination drückt o.ä.  
 
 Die einfachste Form solcher Events haben wir bereits kennengelernt, nämlich den Parameter `command` bei den Buttons.  
@@ -194,7 +204,8 @@ Events können aber noch viel mehr. Ein Event weiss z.B. von sich selbst, auf we
 
 Je nach dem kann das Programm darauf reagieren und eine entsprechende Aktion ausführen.
 
-## Sequenzen 
+### Sequenzen
+
 ```python
 # -*- coding: utf-8 -*-
 
@@ -226,12 +237,13 @@ Events()
 ```
 
 Mit `bind` wird festgelegt, auf welche Eingabe (`sequence`) ein Widget überhaupt reagieren soll. Sobald diese Eingabe erfolgt (im Beispiel oben ein Mausklick), wird die unter `func` angegebene Methode aufgerufen.  
-Der Methode wird dann der ganze Event `event` mit all seinen Informationen als Parameter übergeben.   
+Der Methode wird dann der ganze Event `event` mit all seinen Informationen als Parameter übergeben.
 
 Der Parameter `event` kann dann innerhalb der aufgerufenen Methode ausgewertet werden. Unter `event.widget` findet sich z.B. das Widget, auf dem der Event ausgelöst wurde. 
 Nun kann die `config` dieses Widgets (hier der Parameter `text`) direkt manipuliert werden.
 
-## Kontrollvariablen
+### Kontrollvariablen
+
 Über Kontrollvariablen können bestimmte Aktionen ausgelöst werden, **ohne** dass der Benutzer aktiv einen Event auslösen muss.  
 
 Verschiedene kompatible Widgets werden dazu über eine gemeinsame **Kontrollvariable** verknüpft und aktualisieren sich dynamisch gegenseitig.
@@ -271,10 +283,12 @@ class Controlvars:
 Controlvars()
 ```
 
-# Messageboxes
+## Messageboxes
+
 Messageboxes sind kleine vordefinierte Fensterchen, die dem Benutzer ein Feedback auf seine getätigten Aktionen geben, und gegebenenfalls eine neue Aktion auslösen.  
 
 Es werden drei Arten unterschieden:
+
 - `showinfo`: Enthält einen Titel, eine Message und den Button OK
 - `askyesno`: Enthält einen Titel, eine Message und die Buttons Ja und Nein
 - `askretrycancel`: Enthält einen Titel, eine Message und die Buttons Wiederholen und Abbrechen
@@ -323,17 +337,19 @@ class Messages:
 Messages()
 ```
 
-# Das Canvas-Widget
+## Ein einfaches Zeichenprogramm mit GUI
+
 Ein weiteres Widget, das wir uns bisher noch nicht angeschaut haben, ist das _Canvas_. Was das kann, sieht man z.B. hier: [TkDocs](https://tkdocs.com/tutorial/canvas.html).
 Man kann es verwenden, um z.B. darin Zeichnungen zu erstellen.
 ***
 > **Übung: Simples Malprogramm**
-> 
+>
 > `pyVinci.py`
-> * Mache Dich ein wenig mit der Dokumentation von _Canvas_ widgets vertraut.
-> * Erinnerst Du Dich noch daran, wie wir bestimmte Events verwenden können, mit `bind()`, um damit bestimmte Funktionen auszuführen? Nützliche Events für ein Malprogramm sind beispielsweise `<Button-1>` für die linken Maustaste, oder auch `<B1-Motion>`. Letzteres ist sozusagen ein Dragging, also die Bewegung des Mauszeigers, während die linke Maustaste gedrückt ist. 
-> * Die Koordinaten von der Stelle, an dem ein Event (also z.B. ein Mausklick) ausgelöst wurde, erhält man mit `event.x` bzw. `event.y`
-> * Es gibt nützliche vordefinierte Dialoge, um beispielsweise eine Farbe auszuwählen (`from tkinter.colorchooser import askcolor`).
+>
+> - Mache Dich ein wenig mit der Dokumentation von _Canvas_ widgets vertraut.
+> - Erinnerst Du Dich noch daran, wie wir bestimmte Events verwenden können, mit `bind()`, um damit bestimmte Funktionen auszuführen? Nützliche Events für ein Malprogramm sind beispielsweise `<Button-1>` für die linken Maustaste, oder auch `<B1-Motion>`. Letzteres ist sozusagen ein Dragging, also die Bewegung des Mauszeigers, während die linke Maustaste gedrückt ist. 
+> - Die Koordinaten von der Stelle, an dem ein Event (also z.B. ein Mausklick) ausgelöst wurde, erhält man mit `event.x` bzw. `event.y`
+> - Es gibt nützliche vordefinierte Dialoge, um beispielsweise eine Farbe auszuwählen (`from tkinter.colorchooser import askcolor`).
 > Hier erhält man als Rückgabewert vom Dialog ein Tupel mit zwei Werten: Die gewählte Farbe als RGB oder in hexadezimaler Repräsentation. Wir können den zweiten Wert (Index=1!) verwenden, um die Linienfarbe zu ändern.
-> * Auch um eine Datei zu speichern gibt es bereits einen fertigen Dialog (`from tkinter.filedialog import asksaveasfile`). Hier ist der Rückgabewert entweder der vom Nutzer gewählte Dateiname, oder `None`, falls auch "Abbrechen" geklickt wurde.
-> * Ein weiteres nützliches widget ist vielleicht für dieses Programm `Scale()`. Das gibt einen Schieberegler, mit dem man beispielsweise die Stiftgrösse/Liniendicke wählen kann. Mit `.get()` kann man den aktuell eingestellten Wert ablesen.
+> - Auch um eine Datei zu speichern gibt es bereits einen fertigen Dialog (`from tkinter.filedialog import asksaveasfile`). Hier ist der Rückgabewert entweder der vom Nutzer gewählte Dateiname, oder `None`, falls auch "Abbrechen" geklickt wurde.
+> - Ein weiteres nützliches widget ist vielleicht für dieses Programm `Scale()`. Das gibt einen Schieberegler, mit dem man beispielsweise die Stiftgrösse/Liniendicke wählen kann. Mit `.get()` kann man den aktuell eingestellten Wert ablesen.
