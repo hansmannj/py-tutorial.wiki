@@ -37,7 +37,7 @@ df['X neu'] = df['X'] * 2 + 1000
 
 Damit wird mit nur einer einzelnen Anweisung die Multiplikation und Addition für alle X-Werte vorgenommen. Man braucht dazu also nicht mit einer Schleife über alle Werte zu iterieren. Siehe hierzu auch [hier](https://pandas.pydata.org/docs/getting_started/intro_tutorials/05_add_columns.html#how-to-create-new-columns-derived-from-existing-columns)
 ***
-> **Übung: Excel-File einlesen, bearbeiten und wieder speichern**>
+> **Übung: Excel-File einlesen, bearbeiten und wieder speichern**  
 > `DataFrameFilter.py`
 >
 > 1. Lies die Datei `../resources/Zufallskoordinaten_WGS84.xlsx` (https://raw.githubusercontent.com/hansmannj/py-tutorial/master/resources/Zufallskoordinaten_WGS84.xlsx) ein.
@@ -74,7 +74,7 @@ jupyter notebook
 
 Es öffnet sich dann automatisch ein Browserfenster und zeigt den Inhalt des Verzeichnisses an, in dem man den obigen Befehl ausgeführt hat. In diesem Browserfenster kann man dann ein neues Notebook erstellen. Einzelne Code-Zellen kann man mit `<Shift> + <Enter>` ausführen.
 ***
-> **Übung: Profillinie von Bern nach Locarno**>
+> **Übung: Profillinie von Bern nach Locarno**  
 > `profillinie.py`
 >
 > In dieser Übung kannst Du vieles von dem einsetzen, das Du in den letzten Tagen gelernt hast. Es geht darum, ein Höhenprofil auf einer Linie zwischen `Bern (2598633.75, 1200386.75)` und `Locarno (2711536, 1113566.625)` zu erstellen und zu plotten. Hierzu kannst Du wie folgt vorgehen:

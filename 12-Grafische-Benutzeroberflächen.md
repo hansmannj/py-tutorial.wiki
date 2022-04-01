@@ -342,7 +342,8 @@ Messages()
 Ein weiteres Widget, das wir uns bisher noch nicht angeschaut haben, ist das _Canvas_. Was das kann, sieht man z.B. hier: [TkDocs](https://tkdocs.com/tutorial/canvas.html).
 Man kann es verwenden, um z.B. darin Zeichnungen zu erstellen.
 ***
-> **Übung: Simples Malprogramm**
+
+> **Übung: Simples Malprogramm**  
 > `pyVinci.py`
 >
 > 1. Erstelle eine GUI mit einem Canvas, das als Zeichenfläche dient.
