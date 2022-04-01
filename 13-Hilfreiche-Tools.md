@@ -85,6 +85,7 @@ Es öffnet sich dann automatisch ein Browserfenster und zeigt den Inhalt des Ver
 > 3. Anschliessend möchten wir gern die Profillinie in eine `folium`-Karte plotten. Geht das mit den aktuellen Koordinaten, oder wäre es einfacher, die Koordinaten zu transformieren?
 >
 > _Tipp:_
+> 
 > * Zum ermitteln der Z-Koordinaten gibt es sicher einen [Web-Service von swisstopo](https://api3.geo.admin.ch/services/sdiservices.html)
 > * Falls Du zeilenweise über den DataFrame iterieren möchtest, um beispielsweise einen swisstopo-Service zu nutzen, der Koordinaten transformiert, schaue Dir in der pandas Dokumentation `.iterrows()` an.
 > * Mit `.iterrows()` kannst Du auch wieder über den DataFrame mit den transformierten Koordinaten iterieren, um sie beispielsweise mit `folium.CircleMarker(.....).add_to(....)` Deiner Karte hinzuzufügen.
