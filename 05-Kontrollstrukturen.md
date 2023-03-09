@@ -113,7 +113,26 @@ Eine `while`-Schleife wird ausgeführt, **solange eine Bedingung erfüllt ist**.
 ***
 _`while`-Schleifen sind sehr anfällig für Programmierfehler. Wenn nämlich das Abbruchkriterium fehlt, bleibt das Skript im Block gefangen und befindet sich in einer Endlos-Schleife.  
 Abgebrochen werden kann eine Endlos-Schleife mit `Ctrl+C`._
+Hier wäre der richtige Ort, uns nochmals dem Thema _Debugging_ zuzuwenden
 ***
+
+> **Übung: Debugging**  
+> `debugging.py`
+> 
+> Lege eine Datei mit dem Namen `debugging.py` an und kopiere den folgenden Code hinein:
+> ```python
+> zahl = 1
+>
+> while zahl <= 10:
+>    zahl = zahl - 0.0123456
+>
+> print("Schleife fertig") 
+> ```
+> Wenn man das Script ausführt, hängt es in einer Endlosschleife fest.
+> In diesem Fall ist es recht offensichtlich, woran das liegt. Aber in komplexeren Scripts würde hier der Debugger helfen.
+> Wenn man z.B. den Verdacht hat, dass das Abbruchkriterium einer Schleife nie erreicht wird, kann man einen _Breakpoint_ innerhalb der Schleife setzen. So können wir beispielsweise den Wert der Variablen "zahl" in jedem Schleifendurchlauf beobachten.
+> Um einen Breakpoint zu setzen, die Maus links neben der Zeilennummer bewegen. Es erscheint ein schwach roter Punkt. Wenn man ihn anklickt, wird er hellrot und bleibt fix neben der Zeile. Dieser rote Punkt bedeutet, dass in dieser Zeile die Ausführung des Codes gestoppt wird und man die aktuellen Variablenwerte anschauen kann, bevor der Code weiter ausgeführt wird. Wenn ein Breakpoint innerhalb einer Schleife gesetzt ist, wird der Code bei jedem Schleifendurchlauf an der Stelle unterbrochen, so dass man die aktuellen Variablenwerte anschauen kann.
+
 
 ## Verzweigungen
 

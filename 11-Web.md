@@ -25,14 +25,17 @@ Wir basteln die URL mit den Parametern zusammen zusammen und verwenden Variablen
 ***
 _Für die Kommunikation mit dem Internet ist das Modul `requests` bestens geeignet.  
 Dieses ist nicht im Standardpaket von Python enthalten und muss zuerst installiert werden._  
-  
-_Öffne dazu in PyCharm 'File' > 'Settings', suche dort nach 'Project Interpreter' und klicke oben rechts auf das Plus_  
-![startmenu](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/project_interpreter.png)  
-Suche dann nach 'requests' und klicke unten links auf 'Install Package'  
-![startmenu](https://github.com/hansmannj/py-tutorial/blob/master/screenshots/requests_install.png)  
+
+Glücklicherweise befinden sich in unserem Github-Repository eine [Konfigurationsdatei](https://github.com/hansmannj/py-tutorial/blob/master/Pipfile) für eine _virtuelle Umgebung_.
+Eine _virtuelle Umgebung_ bietet uns die Möglichkeit, für unser Python-Projekt alle Details und benötigten Pakete zu installieren, die wir brauchen.
+Das ist praktisch, wenn man an vielen verschiedenen Python-Projekten arbeitet, in denen man z.B. unterschiedliche Python-Versionen oder verschiedene Pakete benötigt. Man kann dann für jedes einzelne Projekt eine separate _virtuelle Umgebung_ erstellen.
+Wer mehr dazu wissen möchte, kann z.B. hier nachschauen: https://pipenv.pypa.io/en/latest/
+In der Konfigurationsdatei sind alle Pakete, die wir im Laufe unseres Kurses benötigen, bereits aufgelistet.
+Mit `pipenv install dev` können wir sie in einem Schritt installieren. Es kann sein, dass wir zuvor noch `pipenv` selbst installieren müssten.
+Das würde mit `pip install pipenv` funktionieren.
 
 _Innerhalb des Bundesnetzes erscheinen u.U. Fehlermeldungen, und/oder das Package kann gar nicht installiert werden._  
-_Die Übungsleitung hilft euch gerne weiter._
+_Falls das so ist, bitte bei mir melden. Dann können wir das gemeinsam lösen._
 
 ***
 
