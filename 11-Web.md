@@ -29,7 +29,8 @@ Dieses ist nicht im Standardpaket von Python enthalten und muss zuerst installie
 Glücklicherweise befinden sich in unserem Github-Repository eine [Konfigurationsdatei](https://github.com/hansmannj/py-tutorial/blob/master/Pipfile) für eine _virtuelle Umgebung_.
 Eine _virtuelle Umgebung_ bietet uns die Möglichkeit, für unser Python-Projekt alle Details und benötigten Pakete zu installieren, die wir brauchen.
 Das ist praktisch, wenn man an vielen verschiedenen Python-Projekten arbeitet, in denen man z.B. unterschiedliche Python-Versionen oder verschiedene Pakete benötigt. Man kann dann für jedes einzelne Projekt eine separate _virtuelle Umgebung_ erstellen.
-Wer mehr dazu wissen möchte, kann z.B. hier nachschauen: https://pipenv.pypa.io/en/latest/
+Wer mehr dazu wissen möchte, kann z.B. hier nachschauen: https://pipenv.pypa.io/en/latest/.
+
 In der Konfigurationsdatei sind alle Pakete, die wir im Laufe unseres Kurses benötigen, bereits aufgelistet.
 Mit `pipenv install dev` können wir sie in einem Schritt installieren. Es kann sein, dass wir zuvor noch `pipenv` selbst installieren müssten.
 Das würde mit `pip install pipenv` funktionieren.
