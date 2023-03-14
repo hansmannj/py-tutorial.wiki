@@ -162,7 +162,7 @@ Neben dem ist-gleich-Operator gibt es zahlreiche weitere Vergleichsoperatoren:
 | Operator | Bedeutung | Beispiel |
 | :---: | :---: | :---: |
 | `==` | ist gleich | `"a" == "b"` |
-| `!=` | ist ungleich | `"a" == "b"` |
+| `!=` | ist ungleich | `"a" != "b"` |
 | `<` | ist kleiner als | `1 < 2` |
 | `<=` | ist kleiner gleich | `2 <= 2` |
 | `>` | ist grösser als | `1 > 2` |

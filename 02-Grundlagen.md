@@ -16,7 +16,7 @@ Mit Zahlen können wir rechnen, sie runden oder eine Fliesskommazahl in eine Gan
 5 / 3  # Dezimaldivision
 5 // 3  # Ganzzahldivision
 5 % 3  # Modulo, liefert den Rest einer Division
-int(3.414)  # Fliesskommazahl anch Integer casten
+int(3.414)  # Fliesskommazahl nach Integer casten
 ```
 
 ***
