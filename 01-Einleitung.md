@@ -4,7 +4,7 @@
 
 Python ist eine einfach zu lernende, aber mächtige Programmiersprache mit einer eleganten Syntax. Als **interpretierte Sprache** ist sie sowohl für Skripte als auch für die Erweiterung von anpassbaren Applikationen hervorragend geeignet.
 Die aktuelle Version für Windows findet man hier: [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/) (für den Kurs verwenden wir die neuste "Stable Release", dort auf "Download Windows Installer (64-bit)" klicken).
-ACHTUNG: Bitte bei der Installation die entsprechenden Optionen auswählen, dass `pip` mit installiert wird und dass die Option "Add Python to environment variables" ausgewählt ist. Das erspart uns im Laufe des Kurses einige Probleme ;-)
+ACHTUNG: Bitte bei der Installation die entsprechenden Optionen auswählen, dass `pip` mit installiert wird und dass die Option `Add Python to environment variables` ausgewählt ist. Das erspart uns im Laufe des Kurses einige Probleme ;-)
 
 ***
 _Dieses Tutorial behandelt Python in der Version 3.9. Einzelne Beispiele, insbesondere jene aus Kapitel Grafische Benutzeroberflächen sind nicht mit älteren Versionen (2.7.x) kompatibel._
