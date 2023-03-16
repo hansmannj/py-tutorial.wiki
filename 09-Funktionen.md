@@ -88,7 +88,7 @@ _Obiges Beispielskript zu den Primzahlen liefert zwar korrekte Resultate, ist ab
 >
 > - Definiere eine Funktion, die eine Lottoziehung (6 aus 42) simulieren kann
 > - `random.randint(1, 42)` liefert eine Zufallszahl zwischen 1 und 42. (Es braucht also ein `import random` im Script).
-> - Denk daran, dass eine Zahl zur einmal gezogen werden kann. Erinnerst du dich an `set()`
+> - Denk daran, dass eine Zahl zur einmal gezogen werden kann. Erinnerst du dich an `set()`?
 > - Erstelle eine einfache Benutzereingabe für die Abgabe der 6 Tipps. Alternativ kannst du die Tippabgabe auch duch den Zufallsgenerator simulieren
 > - Führe deine Funktion in einer `while`-Schleife solange aus, bis die sechs Zufallszahlen mit den eingegebenen Tipps übereinstimmen
 > - Zähle die Durchläufe
