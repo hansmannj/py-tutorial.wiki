@@ -117,3 +117,12 @@ setup(
     executables=[Executable("[HIER_DER_NAME_DEINER_DATEI_MIT_ENDUNG.py]", base=base)],
 )
 ```
+
+Anschliessend bitte in der command line in dasselbe Verzeichnis wechseln, in dem auch die `.py`-Datei und die `setup.py` liegen.
+Dort dann:
+
+```bash
+python setup.py build
+```
+
+ausführen. Wenn alles gut läuft, dann liegt Deine nagelneue `.exe` nun im Unterverzeichnis `/build/exe.win-amd64-3.11/DATEI.EXE`. 
