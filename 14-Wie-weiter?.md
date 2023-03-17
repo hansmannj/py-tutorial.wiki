@@ -9,7 +9,6 @@ Falls nun die Freude am Programmieren geweckt wurde, was ich sehr hoffe, und du 
 - [The Hitchhiker's Guide to Python](https://docs.python-guide.org), hier insbesondere das Kapitel [Writing Great Python Code](https://docs.python-guide.org/#writing-great-python-code)
 - [https://geopandas.org/en/stable/](https://geopandas.org/en/stable/) ein open source Projekt für einfaches Arbeiten mit Geodaten in Python.
 - Wer gern knifflige Programmieraufgaben möglichst elegant lösen möchte, findet z.B. hier ein paar Herausforderungen [https://www.codewars.com/kata/search/python?q=](https://www.codewars.com/kata/search/python?q=)
-- Wer gern seine Scripts mit Freundinnen oder Freunden teilen möchte, die selber kein Python installiert haben, kann dazu mal das Projekt [py2exe.org](https://www.py2exe.org/) anschauen. Damit kann man seine py-Files in ausführbare .exe-Files umwandeln.
 - Manchmal findet man Diskussionen und Lösungen zu spezifischen Problemem hier: [https://stackoverflow.com/](https://stackoverflow.com/)
 - [https://tkdocs.com/tutorial/index.html](https://tkdocs.com/tutorial/index.html) ist eine gute Übersicht über Konzepte und Widgets von Tk GUIs.
 - Das [pandas-Tutorial](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html) und der [pandas User Guide](https://pandas.pydata.org/docs/user_guide/index.html) sind gute Einstiegspunkte, um sich in diese nützliche Bibliothek einzuarbeiten.
