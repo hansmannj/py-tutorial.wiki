@@ -49,6 +49,7 @@ Um eine virtuelle Umgebung anzulegen:
 - Dort `virtualenv venv` ausführen. Es sollte dann ein neuer Unterordner `venv` im Projektordner angeleget werden
 - Dann mus die virtuelle Umgebung noch aktiviert werden: `C:\Users\SomeUser\project_folder> venv\Scripts\activate`
 - Falls das Script von Windows aus Sicherheitsgründen geblockt wird, was wahrscheinlich der Fall sein wird, im VSCode-Terminal das hier eingeben: `Set-ExecutionPolicy Unrestricted -Scope Process`
+- Jetzt könenn die gewünschten Module installiert werden, z.B.: `pip install requests`, diese werden dann in der virtuelle Umgebung installiert.
 - Zum Feierabend hin kann die virtuelle Umgebung mit `deactivate` im Terminal deaktiviert werden
 
 ***
