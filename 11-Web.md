@@ -38,6 +38,19 @@ Das würde mit `pip install pipenv` funktionieren.
 _Innerhalb des Bundesnetzes erscheinen u.U. Fehlermeldungen, und/oder das Package kann gar nicht installiert werden._  
 _Falls das so ist, bitte bei mir melden. Dann können wir das gemeinsam lösen._
 
+:warning:
+In vielen Jahren hat der Kurs mit `pipenv` gut funktioniert. In letzter Zeit gab es viele Probleme bei der Installation auf Windows-Laptops.
+Wir sind daher auf `virtualenv` umgestiegen: https://docs.python-guide.org/dev/virtualenvs/#lower-level-virtualenv
+Auch hier kann es bei der Installation Probleme geben, aber sie waren vergleichsweise einfach zu lösen.
+Eigentlich sollte virtualenv mit der Python-Installation mitgeliefert werden. Falls das mal nicht der Fall ist, kann es mit `pip install virtualenv` nachinstalliert werden.
+Manchmal hilft es, bereits ignorierte, fehlerhafte Versionen zu ignorieren, und eine Installation zu forcieren: `pip install virtualenv -I`.
+Um eine virtuelle Umgebung anzulegen:
+- im VSCode im Terminal unten (unter Windows sollte das Terminal ein PowerShell sein) in den Projektordern wechseln
+- Dort `virtualenv venv` ausführen. Es sollte dann ein neuer Unterordner `venv` im Projektordner angeleget werden
+- Dann mus die virtuelle Umgebung noch aktiviert werden: `C:\Users\SomeUser\project_folder> venv\Scripts\activate`
+- Falls das Script von Windows aus Sicherheitsgründen geblockt wird, was wahrscheinlich der Fall sein wird, im VSCode-Terminal das hier eingeben: `Set-ExecutionPolicy Unrestricted -Scope Process`
+- Zum Feierabend hin kann die virtuelle Umgebung mit `deactivate` im Terminal deaktiviert werden
+
 ***
 
 ```python
