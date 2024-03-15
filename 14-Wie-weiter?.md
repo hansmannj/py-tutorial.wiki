@@ -13,4 +13,5 @@ Falls nun die Freude am Programmieren geweckt wurde, was ich sehr hoffe, und du 
 - [https://tkdocs.com/tutorial/index.html](https://tkdocs.com/tutorial/index.html) ist eine gute Übersicht über Konzepte und Widgets von Tk GUIs.
 - Das [pandas-Tutorial](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html) und der [pandas User Guide](https://pandas.pydata.org/docs/user_guide/index.html) sind gute Einstiegspunkte, um sich in diese nützliche Bibliothek einzuarbeiten.
 - Dokumentation und Informationen zu `pipenv` gibt es z.B. [hier](https://docs.pipenv.org/) und [hier](https://realpython.com/pipenv-guide/)
+- Dokumentation über die Module, die bereits mit der Python-Installation geliefert werden: [hier](https://docs.python.org/3/py-modindex.html)
 - ...
