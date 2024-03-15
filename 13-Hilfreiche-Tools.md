@@ -98,23 +98,21 @@ eigenständig ausführbare `.exe` Dateien erstellen, die Du dann mit Freundinnen
 Wie das geht, ist hier beschrieben: https://cx-freeze.readthedocs.io/en/latest/setup_script.html#
 Zunächst muss man mit `pip install --upgrade cx_Freeze` das Tool installieren.
 Anschliessend kopiertst Du am besten die `.py`-Datei, aus der Du eine `.exe` machen möchtest, in einen neuen, leeren Ordner. Im selben Ordern bitte  auch eine Datei mit dem Namen `setup.py` erstellen.
-Die `setup.py`sollte dann etwa so aussehen:
+Die `setup.py`sollte dann, gemässe der Modul-Doku, etwa so aussehen:
 
 ```python
 import sys
 from cx_Freeze import setup, Executable
 
-# Dependencies are automatically detected, but it might need fine tuning.
-build_exe_options = {
-    "zip_include_packages": ["encodings", "PySide6"],
-}
+
+# base="Win32GUI" should be used only for Windows GUI app
+base = "Win32GUI" if sys.platform == "win32" else None
 
 setup(
-    name="HIER_DER_NAME_DER_DATEI_OHNE_ENDUNG",
+    name="pyVinci",
     version="0.1",
-    description="My GUI application!",
-    options={"build_exe": build_exe_options},
-    executables=[Executable("[HIER_DER_NAME_DEINER_DATEI_MIT_ENDUNG.py]", base=base)],
+    description="Super tolles Python-Programm mit GUI!",
+    executables=[Executable("pyVinci.py", base=base)],
 )
 ```
 
