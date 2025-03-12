@@ -19,18 +19,6 @@ Mit Zahlen können wir rechnen, sie runden oder eine Fliesskommazahl in eine Gan
 int(3.414)  # Fliesskommazahl nach Integer casten
 ```
 
-***
-_Divisionen werden in Python 2 anders berechnet als in Python 3_:  
-
-Für Python 2 gilt:  
-`/` _ist immer eine Ganzzahldivision, ausser es ist ausdrücklich eine Fliesskommazahl beteiligt_
-
-Beispiel für Python 2:  
-`5 / 2 = 2`  
-`5 / 2.0 = 2.5`  
-`5 // 2.0 = 2.0`
-***
-
 ### Textoperatoren
 
 Texte (immer mit Hochkommata gekennzeichnet) können wir mit `+` zusammenfügen (_concatenate_), mit `*` vervielfachen, in Grossbuchstaben umwandeln, Buchstaben austauschen oder einen Auszug (_substring_) davon anzeigen u.v.m.
