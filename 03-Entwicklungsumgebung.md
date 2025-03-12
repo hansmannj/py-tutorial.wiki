@@ -8,7 +8,7 @@ Es ist möglich, in einem einfachen Texteditor wie Notepad ein Pythonskript zu p
 
 [https://code.visualstudio.com/download](https://code.visualstudio.com/download) (Dort die Version für Dein Betriebssystem herunterladen)
 
-Nach der Installation von Visual Studio Code sollten wir daran denken, zusätzlich noch die `Python Language Support` und die `Python Debugger` Extensions zu installieren.
+Nach der Installation von Visual Studio Code sollten wir daran denken, zusätzlich noch die `Python` Extension (für den "language support") und die `Python Debugger` Extension zu installieren.
 
 > **Übung: IDE**  
 > `ide.py`
