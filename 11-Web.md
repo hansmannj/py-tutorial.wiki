@@ -52,6 +52,9 @@ Um eine virtuelle Umgebung anzulegen:
 - Jetzt könenn die gewünschten Module installiert werden, z.B.: `pip install requests`, diese werden dann in der virtuelle Umgebung installiert.
 - Zum Feierabend hin kann die virtuelle Umgebung mit `deactivate` im Terminal deaktiviert werden
 
+Wenn wir ohne virtuelle Umgebung arbeiten, können wir einfach mit `pip install requests` das benötigte Modul installieren.
+Dann müssen wir wahrscheinlich, damit es funktioniert, noch in Visual Studio Code den `Python Interpreter` entsprechend so konfigurieren, dass wir den globalen verwenden.
+
 ***
 
 ```python
