@@ -35,6 +35,20 @@ text + str(zahl)
 
 Alle Datentypen können wir in eine **Variable** zwischenspeichern. Dazu wählen wir einen beliebigen Variablennamen (**deklarieren**, z.B. `text1`), und weisen einen Wert zu (**initialisieren**).  
 Wir können diesen Wert zu einem beliebigen Zeitpunkt wieder aufgreifen, indem wir ihn über seinen Variablennamen aufrufen.
+
+Als Geomatiker:in begegnen uns Koordinaten ständig. Hier ein konkretes Beispiel mit LV95-Koordinaten und einer Höhenangabe:
+
+```python
+ost = 2600000.0      # LV95 Ostwert in Meter
+nord = 1200000.0     # LV95 Nordwert in Meter
+hoehe = 534.2        # Höhe über Meer in Meter
+punktname = "Bern"   # string
+
+print(punktname + " liegt auf " + str(hoehe) + " m.ü.M.")
+print(f"{punktname} liegt auf {hoehe} m.ü.M.")  # modernere Schreibweise mit f-string
+```
+
+Beachte: `ost` und `nord` sind `float`-Werte (Dezimalzahlen), `hoehe` ebenfalls, `punktname` ist ein `string`. Für eine Textausgabe braucht es `str()`, um Zahlen in Text umzuwandeln – oder besser: einen **f-string** (mit `f` vor den Anführungszeichen), der das automatisch erledigt.
 ***
 
 - _Python ist **case sensitive**. Also immer aufpassen mit Gross- und Kleinschreibung_

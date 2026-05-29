@@ -39,7 +39,7 @@ Natürlich lassen sich Listen auch sortieren. Wir überschreiben die Variable wo
 woche = sorted(woche)
 ```
 
-An Indexposition 2 steht nun nicht mehr der Mittwoch, sondern der Freitag. 
+An Indexposition 2 steht nun nicht mehr der Mittwoch, sondern der Freitag.
 Aus einer Liste entfernt werden könne Einträge über ihre Indexposition oder über ihren Wert:
 
 ```python
@@ -126,4 +126,31 @@ Falls ein neuer Eintrag in das Dictionary aufgenommen werden soll, geht das so:
 
 ```python
 anreden['en'] = 'hello'
+```
+
+Ein Dictionary eignet sich sehr gut, um einen **Messpunkt** mit mehreren Attributen zu beschreiben:
+
+```python
+messpunkt = {
+    'name': 'Belpberg',
+    'ost': 2609345.0,
+    'nord': 1189823.0,
+    'hoehe': 1027.4,
+    'koordinatensystem': 'LV95'
+}
+
+print(messpunkt['name'], "liegt auf", messpunkt['hoehe'], "m.ü.M.")
+```
+
+Eine Liste von Messpunkten als Liste von Dictionaries – so werden Geodaten häufig im Code verwaltet:
+
+```python
+punkte = [
+    {'name': 'A', 'ost': 2600100.0, 'nord': 1200200.0, 'hoehe': 540.1},
+    {'name': 'B', 'ost': 2600350.0, 'nord': 1200450.0, 'hoehe': 563.8},
+    {'name': 'C', 'ost': 2600600.0, 'nord': 1200100.0, 'hoehe': 521.0},
+]
+
+for p in punkte:
+    print(f"Punkt {p['name']}: {p['hoehe']} m.ü.M.")
 ```
