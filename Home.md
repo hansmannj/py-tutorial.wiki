@@ -14,8 +14,8 @@ Das Repository und die Wiki-Pages wurden im Februar 2022 vom [originalen Repo vo
 
 | Kapitel | Thema |
 | :--- | :--- |
-| [01 Einleitung](01-Einleitung) | Was ist Python? Erste Schritte im Interpreter |
-| [02 Git und GitHub](02-Git-und-GitHub) | Markdown, Versionskontrolle, Kursnotizen ab Tag 1 |
+| [01 Git und GitHub](01-Git-und-GitHub) | Markdown, Versionskontrolle, Kursnotizen ab Tag 1 |
+| [02 Einleitung](02-Einleitung) | Was ist Python? Erste Schritte im Interpreter |
 | [03 Entwicklungsumgebung](03-Entwicklungsumgebung) | VS Code einrichten, Debugging |
 
 ### Tag 2: Python Grundlagen
