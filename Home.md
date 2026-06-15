@@ -10,28 +10,43 @@ Das Repository und die Wiki-Pages wurden im Februar 2022 vom [originalen Repo vo
 
 ## Kursstruktur
 
-### Tag 1: Grundlagen
+### Tag 1: Einstieg
 
 | Kapitel | Thema |
 | :--- | :--- |
 | [01 Einleitung](01-Einleitung) | Was ist Python? Erste Schritte im Interpreter |
 | [02 Git und GitHub](02-Git-und-GitHub) | Markdown, Versionskontrolle, Kursnotizen ab Tag 1 |
 | [03 Entwicklungsumgebung](03-Entwicklungsumgebung) | VS Code einrichten, Debugging |
+
+### Tag 2: Python Grundlagen
+
+| Kapitel | Thema |
+| :--- | :--- |
 | [04 Grundlagen](04-Grundlagen) | Datentypen, Operatoren, Variablen - mit LV95-Beispielen |
 | [05 Collections](05-Collections) | Listen, Sets, Tupel, Dictionaries - mit Messpunktdaten |
 | [06 Kontrollstrukturen](06-Kontrollstrukturen) | Schleifen, Verzweigungen, Bounding Box |
 | [07 Benutzereingaben](07-Benutzereingaben) | `sys.argv`, `input()`, f-strings |
-| [08 Funktionen und Tests](08-Funktionen-und-Tests) | Eigene Funktionen, Fehlerbehandlung, pytest |
-| [09 Dateien](09-Dateien) | Dateien lesen und schreiben, CSV mit Koordinaten |
 
-### Tag 2: Werkzeuge und Geo
+### Tag 3: Funktionen, Dateien, Zeit
 
 | Kapitel | Thema |
 | :--- | :--- |
+| [08 Funktionen und Tests](08-Funktionen-und-Tests) | Eigene Funktionen, Fehlerbehandlung, pytest |
+| [09 Dateien](09-Dateien) | Dateien lesen und schreiben, CSV mit Koordinaten |
 | [10 Zeit und Datum](10-Zeit-und-Datum) | Zeitstempel, Datumsberechnungen, Datensatz-Alter |
+
+### Tag 4: Web, Geo und QGIS
+
+| Kapitel | Thema |
+| :--- | :--- |
 | [11 Web und APIs](11-Web-und-APIs) | HTTP-Requests, swisstopo-APIs, uv |
 | [12 Geodaten mit Python](12-Geodaten-mit-Python) | GeoPandas, Shapely, pyproj, folium |
 | [13 QGIS Python](13-QGIS-Python) | Python-Konsole in QGIS, PyQGIS |
-| [14 Hilfreiche Tools](14-Hilfreiche-Tools) | pandas, Jupyter Notebooks |
+
+### Tag 5: Abschluss
+
+| Kapitel | Thema |
+| :--- | :--- |
+| [14 Hilfreiche Tools](14-Hilfreiche-Tools) | pandas, weitere nützliche Bibliotheken |
 | [15 Wie weiter?](15-Wie-weiter) | Ressourcen und nächste Schritte |
 | [16 Claude](16-Claude-Code) | KI-gestützte Entwicklung in VS Code |
