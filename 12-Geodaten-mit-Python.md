@@ -112,7 +112,7 @@ print(result[["name_left", "name_right"]])
 import folium
 
 # Zentrum der Karte auf den Mittelpunkt der Punkte setzen
-mitte = gdf_wgs84.geometry.unary_union.centroid
+mitte = gdf_wgs84.geometry.union_all().centroid
 karte = folium.Map(location=[mitte.y, mitte.x], zoom_start=10)
 
 # Alle Messpunkte als Marker hinzufügen
@@ -144,9 +144,8 @@ _GeoPackage (`.gpkg`) ist heute der empfohlene Standard für den Austausch von V
 >
 > 1. Lade `messpunkte.csv` (aus Kapitel 8) und erstelle daraus einen GeoDataFrame in LV95.
 > 2. Projiziere die Punkte nach WGS84.
-> 3. Berechne den Puffer (2 km Radius) um jeden Punkt. Welche Puffer überschneiden sich? (`buffer1.intersects(buffer2)`)
-> 4. Erstelle eine folium-Karte mit den Messpunkten. Zeige im Tooltip Name und Höhe an.
-> 5. Speichere die Karte als `messpunkte.html` und öffne sie im Browser.
+> 3. Erstelle eine folium-Karte mit den Messpunkten. Zeige im Tooltip Name und Höhe an.
+> 4. Speichere die Karte als `messpunkte.html` und öffne sie im Browser.
 
 ***
 
