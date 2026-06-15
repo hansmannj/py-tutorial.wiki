@@ -55,8 +55,8 @@ _Ausführliche Übersicht aller Formatcodes: [Python time-Modul Dokumentation](h
 >
 > Schreibe ein Programm mit interaktiver Benutzereingabe, das folgende Fragen beantwortet:
 >
-> - An welchem Wochentag wurdest du geboren?
-> - An welchem Wochentag feierst du deinen 30. Geburtstag?
+> - An welchem Wochentag wurdest Du geboren?
+> - An welchem Wochentag feierst Du Deinen 30. Geburtstag?
 
 ***
 

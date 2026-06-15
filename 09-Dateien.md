@@ -44,7 +44,7 @@ _In die allererste Zeile des Scripts exakt folgende Zeile einfügen:_
 >
 > _Tipps:_
 >
- > - Schritt 1 und 2 kannst du auch manuell ohne Programmieren machen, oder du lädst die Datei [hier herunter](https://raw.githubusercontent.com/hansmannj/py-tutorial/master/resources/personen.txt).
+ > - Schritt 1 und 2 kannst Du auch manuell ohne Programmieren machen, oder Du lädst die Datei [hier herunter](https://raw.githubusercontent.com/hansmannj/py-tutorial/master/resources/personen.txt).
  > - Nutze `.strip()` um Zeilenumbrüche zu eliminieren.
  > - Mit `.split(" ")` können Vor- und Nachname in eine Liste mit zwei Einträgen aufgeteilt werden, die nachher über ihren Index `[]` angesprochen werden können.
  > - `with open` mit dem Parameterwert `"w"` öffnet einen Schreibzugriff (**w**rite) auf eine Datei. Eine bestehende Datei wird überschrieben, eine neue automatisch angelegt.
@@ -55,7 +55,7 @@ _In die allererste Zeile des Scripts exakt folgende Zeile einfügen:_
 > **Übung: CSV mit Koordinaten lesen und schreiben**
 > `koordinaten_csv.py`
 >
-> In der Geomatik werden Koordinaten häufig als CSV-Dateien ausgetauscht. In dieser Übung liest du eine solche Datei ein, berechnest die Höhendifferenz zwischen den Punkten und schreibst das Ergebnis in eine neue Datei.
+> In der Geomatik werden Koordinaten häufig als CSV-Dateien ausgetauscht. In dieser Übung liest Du eine solche Datei ein, berechnest die Höhendifferenz zwischen den Punkten und schreibst das Ergebnis in eine neue Datei.
 >
 > Lade die Datei `messpunkte.csv` herunter (oder lege sie manuell an):
 >
@@ -77,7 +77,7 @@ _In die allererste Zeile des Scripts exakt folgende Zeile einfügen:_
 > _Tipps:_
 >
 > - Denke daran, die Höhe mit `float()` in eine Zahl umzuwandeln.
-> - Um den tiefsten Punkt zu finden, kannst du zuerst alle Höhen in eine Liste speichern und dann `min()` verwenden.
+> - Um den tiefsten Punkt zu finden, kannst Du zuerst alle Höhen in eine Liste speichern und dann `min()` verwenden.
 > - Runde die Differenz mit `round()` auf eine Dezimalstelle.
 >
-> _Die `messpunkte.csv` begegnet euch in Kapitel 12 wieder — dann laden wir sie mit zwei Zeilen GeoPandas und stellen alle Punkte auf einer interaktiven Karte dar. Lohnt sich also, die Datei zu behalten._
+> _Die `messpunkte.csv` begegnet euch in Kapitel 12 wieder - dann laden wir sie mit zwei Zeilen GeoPandas und stellen alle Punkte auf einer interaktiven Karte dar. Lohnt sich also, die Datei zu behalten._

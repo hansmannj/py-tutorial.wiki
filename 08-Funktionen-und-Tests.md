@@ -60,7 +60,7 @@ _Wenn Funktionen ein komplexeres mathematisches Problem sehr effizient lösen, s
 
 ## Fehlerbehandlung
 
-Um zu verhindern, dass ein Skript abstürzt — weil der Benutzer eine falsche Eingabe gemacht hat oder weil ein unerwarteter Zustand auftritt — gibt es das Konstrukt der **Fehlerbehandlung**.
+Um zu verhindern, dass ein Skript abstürzt - weil der Benutzer eine falsche Eingabe gemacht hat oder weil ein unerwarteter Zustand auftritt - gibt es das Konstrukt der **Fehlerbehandlung**.
 
 ```python
 try:
@@ -75,7 +75,7 @@ finally:
 
 - Im `try`-Block steht der Code, der einen Fehler verursachen könnte.
 - `except` fängt einen bestimmten Fehlertyp ab. Mit `Exception` fängt man alle Fehler auf.
-- `finally` wird immer ausgeführt — egal ob ein Fehler aufgetreten ist oder nicht.
+- `finally` wird immer ausgeführt - egal ob ein Fehler aufgetreten ist oder nicht.
 
 Typisches Anwendungsbeispiel: Benutzereingabe validieren.
 
@@ -101,7 +101,7 @@ def eingabe_als_zahl(aufforderung: str) -> float:
 
 ## Tests mit pytest
 
-Wenn wir eigene Funktionen schreiben, wollen wir sicherstellen, dass sie korrekt funktionieren — auch nach späteren Änderungen. Ein Test, der fehlschlägt, ist dabei keine Katastrophe. Er ist eine Erkenntnis. Die Katastrophe war vorher, als der Fehler unentdeckt war.
+Wenn wir eigene Funktionen schreiben, wollen wir sicherstellen, dass sie korrekt funktionieren - auch nach späteren Änderungen. Ein Test, der fehlschlägt, ist dabei keine Katastrophe. Er ist eine Erkenntnis. Die Katastrophe war vorher, als der Fehler unentdeckt war.
 
 Dafür gibt es **automatisierte Tests**.
 
@@ -140,7 +140,7 @@ pytest zeigt für jeden Test, ob er bestanden hat (`.`) oder fehlgeschlagen ist 
 ***
 _`assert` ist Pythons eingebaute Prüfung: Wenn der Ausdruck dahinter `False` ergibt, wird ein Fehler ausgelöst. Tests lesen sich fast wie Sätze: „Stelle sicher, dass der Durchmesser bei Radius 5 gleich 10 ist."_
 
-_Bei **Fliesskommazahlen** nie mit `==` vergleichen — `0.1 + 0.2` ergibt intern `0.30000000000000004`, nicht `0.3`. Für floats deshalb `pytest.approx()` verwenden. Bei ganzen Zahlen (`int`) und Strings ist `==` problemlos._
+_Bei **Fliesskommazahlen** nie mit `==` vergleichen - `0.1 + 0.2` ergibt intern `0.30000000000000004`, nicht `0.3`. Für floats deshalb `pytest.approx()` verwenden. Bei ganzen Zahlen (`int`) und Strings ist `==` problemlos._
 ***
 
 > **Übung: Tests schreiben**
@@ -150,7 +150,7 @@ _Bei **Fliesskommazahlen** nie mit `==` vergleichen — `0.1 + 0.2` ergibt inter
 > 2. Erstelle eine neue Datei `test_kreis.py`.
 > 3. Schreibe mindestens drei Testfunktionen für `calc_diameter`, `circumference` und `calc_area`.
 > 4. Führe die Tests mit `pytest test_kreis.py` aus.
-> 5. Verändere eine Funktion in `kreis_funktion.py` absichtlich falsch — und prüfe, ob pytest den Fehler erkennt.
+> 5. Verändere eine Funktion in `kreis_funktion.py` absichtlich falsch - und prüfe, ob pytest den Fehler erkennt.
 
 ***
 
@@ -163,7 +163,7 @@ _Bei **Fliesskommazahlen** nie mit `==` vergleichen — `0.1 + 0.2` ergibt inter
 >
 > - Definiere eine Funktion, die eine Lottoziehung (6 aus 42) simulieren kann.
 > - `random.randint(1, 42)` liefert eine Zufallszahl zwischen 1 und 42. (Es braucht ein `import random`.)
-> - Denk daran, dass eine Zahl nur einmal gezogen werden kann. Erinnerst du dich an `set()`?
+> - Denk daran, dass eine Zahl nur einmal gezogen werden kann. Erinnerst Du Dich an `set()`?
 > - Erstelle eine einfache Benutzereingabe für die Abgabe der 6 Tipps.
-> - Führe deine Funktion in einer `while`-Schleife solange aus, bis die sechs Zufallszahlen mit den Tipps übereinstimmen.
+> - Führe Deine Funktion in einer `while`-Schleife solange aus, bis die sechs Zufallszahlen mit den Tipps übereinstimmen.
 > - Zähle die Durchläufe.

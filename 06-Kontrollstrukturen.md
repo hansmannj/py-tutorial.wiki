@@ -71,7 +71,7 @@ Die Anzahl Elemente ergibt sich aus der Listenlänge.
 >
 > _Tipp:_
 >
-> - alle Buchstaben des Alphabets erhältst du z.B. so: `abc = string.ascii_lowercase`
+> - alle Buchstaben des Alphabets erhältst Du z.B. so: `abc = string.ascii_lowercase`
 > - nutze z.B. `sorted` mit `reverse=True` für absteigende Sortierung
 >
 > _Beispiel:_

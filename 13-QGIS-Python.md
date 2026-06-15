@@ -1,18 +1,18 @@
 # QGIS Python
 
-QGIS hat eine eingebaute Python-Konsole. Damit kann man direkt mit dem geöffneten Projekt, den geladenen Layern und den Geodaten interagieren — ohne ein separates Skript zu schreiben, und ohne 47 Menüklicks für eine einfache Abfrage.
+QGIS hat eine eingebaute Python-Konsole. Damit kann man direkt mit dem geöffneten Projekt, den geladenen Layern und den Geodaten interagieren - ohne ein separates Skript zu schreiben, und ohne 47 Menüklicks für eine einfache Abfrage.
 
-Wer bis hierhin durchgehalten hat, versteht jetzt alles, was dazu nötig ist: Variablen, Schleifen, Bedingungen, Funktionen. Die QGIS-Konsole ist einfach Python — in einem anderen Kontext.
+Wer bis hierhin durchgehalten hat, versteht jetzt alles, was dazu nötig ist: Variablen, Schleifen, Bedingungen, Funktionen. Die QGIS-Konsole ist einfach Python - in einem anderen Kontext.
 
 Die Konsole öffnet man über: **Erweiterungen → Python-Konsole** (oder `Ctrl+Alt+P`).
 
 ***
-_Die QGIS Python-Konsole funktioniert auf Windows, macOS und Linux identisch — QGIS bringt sein eigenes Python mit._
+_Die QGIS Python-Konsole funktioniert auf Windows, macOS und Linux identisch - QGIS bringt sein eigenes Python mit._
 ***
 
 ## POC: Kantonsgrenzen von swisstopo laden und auswerten
 
-Hier ein vollständiges Proof-of-Concept, das zeigt, wie man einen swisstopo-Layer direkt aus der Python-Konsole lädt und auswertet — ohne vorher irgendetwas manuell zu klicken.
+Hier ein vollständiges Proof-of-Concept, das zeigt, wie man einen swisstopo-Layer direkt aus der Python-Konsole lädt und auswertet - ohne vorher irgendetwas manuell zu klicken.
 
 ### Schritt 1: Layer laden
 
@@ -36,7 +36,7 @@ else:
     print("Fehler: Layer konnte nicht geladen werden.")
 ```
 
-Der Layer erscheint danach in der QGIS-Legende — genau so, als hätte man ihn manuell über den Layer-Dialog hinzugefügt.
+Der Layer erscheint danach in der QGIS-Legende - genau so, als hätte man ihn manuell über den Layer-Dialog hinzugefügt.
 
 ### Schritt 2: Felder anzeigen
 
@@ -72,10 +72,10 @@ layer.selectByIds(ids)
 print(f"{len(ids)} Kantone selektiert")
 ```
 
-Die selektierten Features werden in QGIS gelb hervorgehoben — Python-Code und Karte interagieren direkt.
+Die selektierten Features werden in QGIS gelb hervorgehoben - Python-Code und Karte interagieren direkt.
 
 ***
-_`iface` ist das Interface zu QGIS selbst — automatisch verfügbar, kein Import nötig. `QgsProject.instance()` ist das aktuelle QGIS-Projekt._
+_`iface` ist das Interface zu QGIS selbst - automatisch verfügbar, kein Import nötig. `QgsProject.instance()` ist das aktuelle QGIS-Projekt._
 ***
 
 ## Grundprinzip
@@ -98,7 +98,7 @@ for feature in list(layer.getFeatures())[:10]:  # max. 10, sonst endlos bei gros
     print(f"{name}: Fläche {geom.area() / 1e6:.0f} km²")
 ```
 
-`feature["NAME"]` greift auf die Attributspalte `NAME` zu — genau wie bei einem Dictionary.
+`feature["NAME"]` greift auf die Attributspalte `NAME` zu - genau wie bei einem Dictionary.
 
 ## Ausgewählte Features
 
@@ -132,7 +132,7 @@ Grössere Skripte schreibt man nicht in der Konsole, sondern im eingebauten **Ed
 > 4. Gib die 5 flächengrössten Kantone aus (berechne die Fläche mit `feature.geometry().area()`).
 > 5. Selektiere alle Kantone, die an den Kanton Bern grenzen.
 >
-> _Tipp:_ Mit `layer.fields().names()` siehst du die genauen Spaltennamen — Gross-/Kleinschreibung zählt.
+> _Tipp:_ Mit `layer.fields().names()` siehst Du die genauen Spaltennamen - Gross-/Kleinschreibung zählt.
 
 ***
 

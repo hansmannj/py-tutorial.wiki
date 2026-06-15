@@ -31,7 +31,7 @@ Dieses ist nicht im Standardpaket von Python enthalten und muss zuerst installie
 
 Eine **virtuelle Umgebung** hält alle installierten Pakete eines Projekts sauber getrennt voneinander. So kann man für jedes Projekt eigene Pakete und Versionen haben, ohne dass sie sich gegenseitig in die Quere kommen.
 
-Wir nutzen dafür **uv** — ein modernes, sehr schnelles Werkzeug (ersetzt das ältere `pipenv` / `virtualenv`).
+Wir nutzen dafür **uv** - ein modernes, sehr schnelles Werkzeug (ersetzt das ältere `pipenv` / `virtualenv`).
 
 **Installation von uv** (einmalig):
 

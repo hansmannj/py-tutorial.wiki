@@ -20,7 +20,7 @@ print(f"Deine Eingabe war: {user_param}")
 
 - Mit dem Befehl `import` können wir die Standardfunktionalität von Python beliebig erweitern. Das Modul `sys` beinhaltet z.B. viele Funktionen des Betriebssystems, um mit diesem kommunizieren zu können.
 - Wird das Skript in der Windows Kommandozeile gestartet, werden alle Benutzereingaben in der Liste `sys.argv` gespeichert. Der erste Eintrag (an der nullten Indexposition) ist immer der Dateiname des Skripts selbst. Ab dem zweiten Eintrag (ab Index 1) folgen die Parameter. Wenn es mehrere Parameter gibt, werden diese bei der Eingabe auf der Kommandozeile mit einem Leerschlag getrennt. Enthält der Parameter selber Leerschläge, gehören Anführungszeichen drum.
-- [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals), wie in `print(f"Deine Eingabe war: {}")` sind eine Möglichkeit, in Strings einen Platzhalter `{}` durch deinen Variablenwert zu ersetzen.
+- [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals), wie in `print(f"Deine Eingabe war: {}")` sind eine Möglichkeit, in Strings einen Platzhalter `{}` durch Deinen Variablenwert zu ersetzen.
 - Der Userinput wird von Python immer als String interpretiert, auch wenn eine Zahl eingegeben wird. Der Input muss also gegebenenfalls zuerst in den richtigen Datentyp gecastet werden.
 
 > **Übung: Benutzereingaben**
@@ -33,7 +33,7 @@ print(f"Deine Eingabe war: {user_param}")
 >
 > _Tipps_:
 >
-> - Entscheide selber, ob du `input()` oder `sys.argv[]` einsetzen möchtest.
+> - Entscheide selber, ob Du `input()` oder `sys.argv[]` einsetzen möchtest.
 > - Importiere das Modul `math` und nutze die Konstante `pi` für die Kreiszahl.
 
 ***
@@ -48,6 +48,6 @@ print(f"Deine Eingabe war: {user_param}")
 >
 > _Tipps:_
 >
-> - Der Userinput ist immer ein String — denke an `float()` oder `int()` zum Umwandeln.
+> - Der Userinput ist immer ein String - denke an `float()` oder `int()` zum Umwandeln.
 > - Zahlen lassen sich mit f-strings und dem Format-Code `:,.0f` mit Tausendertrennzeichen ausgeben:
->   `f"{wert:,.0f}"` — ersetze das Komma bei Bedarf mit einem Apostroph über `str.replace()`.
+>   `f"{wert:,.0f}"` - ersetze das Komma bei Bedarf mit einem Apostroph über `str.replace()`.

@@ -1,8 +1,8 @@
 # Willkommen im py-tutorial
 
-Dieses Tutorial vermittelt Python für **Geomatiklernende** — praxisnah, mit direktem Bezug zu Koordinaten, Geodaten und den Werkzeugen des Geomatikalltags.
+Dieses Tutorial vermittelt Python für **Geomatiklernende** - praxisnah, mit direktem Bezug zu Koordinaten, Geodaten und den Werkzeugen des Geomatikalltags.
 
-Ziel ist kein vollständiger Sprachkurs, sondern ein solider Einstieg: nach dem Kurs kannst du eigenständige Python-Skripte schreiben, Geodaten verarbeiten und dich in neue Themen einarbeiten.
+Ziel ist kein vollständiger Sprachkurs, sondern ein solider Einstieg: nach dem Kurs kannst Du eigenständige Python-Skripte schreiben, Geodaten verarbeiten und Dich in neue Themen einarbeiten.
 
 Das Repository und die Wiki-Pages wurden im Februar 2022 vom [originalen Repo von Elias Raymann](https://github.com/eraymann/py-tutorial/wiki) gecloned.
 

@@ -1,14 +1,14 @@
 # Geodaten mit Python
 
-Bis jetzt haben wir Koordinaten als gewöhnliche Zahlen behandelt — Ostwerte in einer Variable, Nordwerte in einer anderen, eine `for`-Schleife drüber, fertig. Das funktioniert für einfache Aufgaben, stösst aber schnell an Grenzen: Was ist mit Polygonen? Mit Koordinatensystemen? Mit der Frage, welcher Punkt in welchem Gebiet liegt?
+Bis jetzt haben wir Koordinaten als gewöhnliche Zahlen behandelt - Ostwerte in einer Variable, Nordwerte in einer anderen, eine `for`-Schleife drüber, fertig. Das funktioniert für einfache Aufgaben, stösst aber schnell an Grenzen: Was ist mit Polygonen? Mit Koordinatensystemen? Mit der Frage, welcher Punkt in welchem Gebiet liegt?
 
-Mit **GeoPandas** und **Shapely** heben wir das auf ein anderes Level — und die Messpunkte, die uns seit Kapitel 4 begleiten, bekommen endlich ihre verdiente Karte.
+Mit **GeoPandas** und **Shapely** heben wir das auf ein anderes Level - und die Messpunkte, die uns seit Kapitel 4 begleiten, bekommen endlich ihre verdiente Karte.
 
 ## Kurze Einführung: pandas
 
-GeoPandas baut auf **pandas** auf — einem Python-Werkzeug für tabellarische Daten. Wir schauen uns pandas in Kapitel 14 genauer an. Hier nur so viel, wie wir für GeoPandas brauchen:
+GeoPandas baut auf **pandas** auf - einem Python-Werkzeug für tabellarische Daten. Wir schauen uns pandas in Kapitel 14 genauer an. Hier nur so viel, wie wir für GeoPandas brauchen:
 
-Ein **DataFrame** ist im Wesentlichen eine Tabelle — Zeilen und Spalten, wie eine CSV-Datei oder ein Excel-Sheet, aber direkt im Python-Code bearbeitbar. `pd.read_csv()` liest eine CSV-Datei in einen DataFrame ein, auf einzelne Spalten greift man mit `df["spaltenname"]` zu:
+Ein **DataFrame** ist im Wesentlichen eine Tabelle - Zeilen und Spalten, wie eine CSV-Datei oder ein Excel-Sheet, aber direkt im Python-Code bearbeitbar. `pd.read_csv()` liest eine CSV-Datei in einen DataFrame ein, auf einzelne Spalten greift man mit `df["spaltenname"]` zu:
 
 ```python
 import pandas as pd
@@ -28,11 +28,11 @@ uv pip install geopandas folium
 
 GeoPandas bringt automatisch **Shapely** (Geometrieoperationen) und **pyproj** (Koordinatentransformation) mit.
 
-## GeoDataFrame — pandas mit Geometrie
+## GeoDataFrame - pandas mit Geometrie
 
-Erinnert ihr euch an `messpunkte.csv` aus Kapitel 8? Damals haben wir sie Zeile für Zeile mit `open()` eingelesen, den String mit `.split(",")` zerlegt und jeden Wert manuell umgewandelt. Das war lehrreich — aber ab jetzt gibt es einen eleganteren Weg.
+Erinnert ihr euch an `messpunkte.csv` aus Kapitel 8? Damals haben wir sie Zeile für Zeile mit `open()` eingelesen, den String mit `.split(",")` zerlegt und jeden Wert manuell umgewandelt. Das war lehrreich - aber ab jetzt gibt es einen eleganteren Weg.
 
-Ein **GeoDataFrame** ist ein pandas DataFrame mit einer zusätzlichen Spalte für Geometrien (`geometry`). Jede Zeile ist ein Messpunkt, eine Linie oder ein Polygon — inklusive Koordinatensystem.
+Ein **GeoDataFrame** ist ein pandas DataFrame mit einer zusätzlichen Spalte für Geometrien (`geometry`). Jede Zeile ist ein Messpunkt, eine Linie oder ein Polygon - inklusive Koordinatensystem.
 
 ```python
 import geopandas as gpd
@@ -52,11 +52,11 @@ print(gdf)
 print(gdf.crs)
 ```
 
-`crs="EPSG:2056"` teilt GeoPandas mit, dass unsere Koordinaten im Schweizer Landeskoordinatensystem LV95 vorliegen. EPSG ist ein weltweites Register von Koordinatensystemen — jedes hat eine eindeutige Nummer. LV95 ist 2056, WGS84 ist 4326. Diese beiden werden uns noch oft begegnen.
+`crs="EPSG:2056"` teilt GeoPandas mit, dass unsere Koordinaten im Schweizer Landeskoordinatensystem LV95 vorliegen. EPSG ist ein weltweites Register von Koordinatensystemen - jedes hat eine eindeutige Nummer. LV95 ist 2056, WGS84 ist 4326. Diese beiden werden uns noch oft begegnen.
 
 ## Koordinaten umprojizieren
 
-Für die Visualisierung auf Web-Karten brauchen wir WGS84 (Längen-/Breitengrade). Das geht mit einer einzigen Zeile — was in Kapitel 11 noch einen HTTP-Request an einen swisstopo-Dienst brauchte, erledigt pyproj jetzt lokal, ohne Internetverbindung:
+Für die Visualisierung auf Web-Karten brauchen wir WGS84 (Längen-/Breitengrade). Das geht mit einer einzigen Zeile - was in Kapitel 11 noch einen HTTP-Request an einen swisstopo-Dienst brauchte, erledigt pyproj jetzt lokal, ohne Internetverbindung:
 
 ```python
 gdf_wgs84 = gdf.to_crs("EPSG:4326")
@@ -66,7 +66,7 @@ print(gdf_wgs84.geometry[0])  # POINT (7.xxx 46.xxx)
 ```
 
 ***
-_pyproj kennt mehr Koordinatensysteme als die meisten von uns — darunter auch ein paar, die man wirklich nicht braucht. EPSG:2056 und EPSG:4326 reichen für die Schweiz in 99% der Fälle._
+_pyproj kennt mehr Koordinatensysteme als die meisten von uns - darunter auch ein paar, die man wirklich nicht braucht. EPSG:2056 und EPSG:4326 reichen für die Schweiz in 99% der Fälle._
 ***
 
 ## Geometrien mit Shapely
@@ -89,11 +89,11 @@ buffer = p.buffer(5000)
 print(f"Pufferfläche: {buffer.area / 1e6:.2f} km²")
 ```
 
-In Kapitel 7 haben wir eine `distanz()`-Funktion mit Pythagoras geschrieben — `p.distance(p2)` macht exakt dasselbe, nur kürzer.
+In Kapitel 7 haben wir eine `distanz()`-Funktion mit Pythagoras geschrieben - `p.distance(p2)` macht exakt dasselbe, nur kürzer.
 
 ## Räumliche Abfragen
 
-Erinnert ihr euch an die Bounding-Box-Übung aus Kapitel 5? Dort haben wir von Hand geprüft, ob ein Punkt innerhalb eines Rechtecks liegt — mit `if` und `and`. Ein **räumlicher Join** macht dasselbe, aber für beliebige Polygone und ganze Datensätze auf einmal:
+Erinnert ihr euch an die Bounding-Box-Übung aus Kapitel 5? Dort haben wir von Hand geprüft, ob ein Punkt innerhalb eines Rechtecks liegt - mit `if` und `and`. Ein **räumlicher Join** macht dasselbe, aber für beliebige Polygone und ganze Datensätze auf einmal:
 
 ```python
 # Messgebiete (Polygone) laden
@@ -104,7 +104,7 @@ result = gpd.sjoin(gdf, zonen, how="left", predicate="within")
 print(result[["name_left", "name_right"]])
 ```
 
-`sjoin` ist das Pendant zu einer SQL-Abfrage mit `ST_Within` — aber in zwei Zeilen Python, ohne Datenbank.
+`sjoin` ist das Pendant zu einer SQL-Abfrage mit `ST_Within` - aber in zwei Zeilen Python, ohne Datenbank.
 
 ## Auf einer Karte darstellen
 

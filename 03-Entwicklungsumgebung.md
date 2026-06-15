@@ -13,9 +13,9 @@ Nach der Installation von Visual Studio Code sollten wir daran denken, zusätzli
 > **Übung: IDE**  
 > `ide.py`
 >
-> - Mache dich mit der Oberfläche von Visual Studio Code vertraut
+> - Mache Dich mit der Oberfläche von Visual Studio Code vertraut
 > - Probiere anhand der Beispiele von oben ein paar Zeilen Pythoncode zu programmieren
-> - Führe deinen Code aus. Nutze den Befehl `print()` zur Ausgabe deiner Resultate.
+> - Führe Deinen Code aus. Nutze den Befehl `print()` zur Ausgabe Deiner Resultate.
 
 Ein Pythonskript ist eine Textdatei mit der Dateiendung `py`.
 Ein als Datei abgespeichertes Pythonskript lässt sich auf verschiedene Arten ausführen:

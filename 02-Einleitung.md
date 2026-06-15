@@ -12,11 +12,11 @@ _Dieses Tutorial behandelt Python in der Version 3.9. Einzelne Beispiele, insbes
 
 ## Prozesse
 
-Programmieren ist nichts anderes, als einen Arbeitsablauf (**Prozess**) aufzuschreiben. Ein Prozess ist eine Menge an Schritten, denen du folgen musst, um eine Aufgabe auszuführen.
-Ohne einen Ablaufplan können Computer keine Aufgaben ausführen. Als Programmierer musst du dem Computer sagen, welche Schritte er ausführen soll, in welcher Reihenfolge und wie oft er sie ausführen soll, und du musst ihn auf alle Ausnahmen, die auftreten und zu einem Fehler führen können, vorbereiten. Alle diese Informationen sind in einem Programm (Software, Skript, App, Anwendung) beschrieben.
+Programmieren ist nichts anderes, als einen Arbeitsablauf (**Prozess**) aufzuschreiben. Ein Prozess ist eine Menge an Schritten, denen Du folgen musst, um eine Aufgabe auszuführen.
+Ohne einen Ablaufplan können Computer keine Aufgaben ausführen. Als Programmierer musst Du dem Computer sagen, welche Schritte er ausführen soll, in welcher Reihenfolge und wie oft er sie ausführen soll, und Du musst ihn auf alle Ausnahmen, die auftreten und zu einem Fehler führen können, vorbereiten. Alle diese Informationen sind in einem Programm (Software, Skript, App, Anwendung) beschrieben.
 
 ***
-_Ein Programm ist ein festgeschriebener Arbeitsablauf, den du verwendest, um dem Computer zu sagen, was er machen soll, wann er es machen soll und wie er es machen soll.
+_Ein Programm ist ein festgeschriebener Arbeitsablauf, den Du verwendest, um dem Computer zu sagen, was er machen soll, wann er es machen soll und wie er es machen soll.
 Legen wir los und sagen unserem Computer, was er zu tun hat._
 ***
 
@@ -58,4 +58,4 @@ In der Einleitung stand, dass Python eine interpretierte Sprache ist. Dies bedeu
 > `3//2`  
 > `3/2.0`  
 > `3/0`  
-> Mit dem Befehl `exit()` kannst du die Kommandozeile schliessen.
+> Mit dem Befehl `exit()` kannst Du die Kommandozeile schliessen.
