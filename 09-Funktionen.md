@@ -7,7 +7,7 @@ Das tönt komplizierter als es ist, und wir sind bisher auch schon zahlreichen F
 
 Die **Syntax**, das heisst die Grammatik der Programmiersprache, sieht allgemein so aus:
 
-```
+```text
 objekt.funktion(parameter)
 ```
 
@@ -23,7 +23,7 @@ Das Objekt ist in diesem Fall der String `"hello world"`, die Funktion heisst `r
 
 Für die verschiedensten Objektarten bietet Python zahlreiche vorgefertigte Funktionen (**built-in**) an, z.B. `.sum()`, `.upper()`, `.open()`, `.append()` u.v.m.  
 
-Wenn eine Funktion keine Parameter benötigt, müssen die Klammern trotzdem geschrieben werden. 
+Wenn eine Funktion keine Parameter benötigt, müssen die Klammern trotzdem geschrieben werden.
 
 ## Eigene Funktionen
 
@@ -44,7 +44,7 @@ print(result)
 - Eine Methode hat meistens einen Rückgabewert, der hinter dem Befehl `return` steht.
 - Die Methode muss im Skript immer definiert werden, _bevor_ sie aufgerufen wird.
 
-Das Beispiel oben veranschaulicht zwar den Aufbau einer Funktion, sie ergibt aber wenig Sinn, da wir genauso schreiben könnten `print(4 + 9)`. 
+Das Beispiel oben veranschaulicht zwar den Aufbau einer Funktion, sie ergibt aber wenig Sinn, da wir genauso schreiben könnten `print(4 + 9)`.
 
 Das folgende Beispiel ist schon viel sinnvoller. Die Funktion prüft, ob eine Zahl eine Primzahl ist.
 
@@ -78,6 +78,62 @@ _Obiges Beispielskript zu den Primzahlen liefert zwar korrekte Resultate, ist ab
 >
 > _Tipp:_  
 > Nutze für die Gültigkeitsprüfung das _Casting_ und das Konzept der Fehlerbehandlung `try`/`except`.
+***
+
+## Tests mit pytest
+
+Wenn wir eigene Funktionen schreiben, wollen wir sicherstellen, dass sie korrekt funktionieren — auch nach späteren Änderungen. Dafür gibt es **automatisierte Tests**.
+
+Das beliebteste Test-Werkzeug für Python ist **pytest**. Es ist nicht im Standardpaket enthalten und muss zuerst installiert werden:
+
+```bash
+pip install pytest
+```
+
+Ein Test ist einfach eine Funktion, deren Name mit `test_` beginnt. pytest findet und führt sie automatisch aus.
+
+```python
+# Datei: test_kreis.py
+import math
+from kreis_funktion import calc_diameter, circumference, calc_area
+
+def test_durchmesser():
+    assert calc_diameter(5) == 10
+
+def test_umfang():
+    assert round(circumference(1), 4) == round(2 * math.pi, 4)
+
+def test_flaeche():
+    assert round(calc_area(2), 4) == round(4 * math.pi, 4)
+```
+
+Ausführen im Terminal (im selben Ordner wie die Dateien):
+
+```bash
+pytest test_kreis.py
+```
+
+pytest zeigt für jeden Test, ob er bestanden hat (`.`) oder fehlgeschlagen ist (`F`). Bei einem Fehler wird genau angezeigt, welcher Wert erwartet wurde und welcher tatsächlich zurückgekommen ist.
+
+***
+_`assert` ist Pythons eingebaute Prüfung: Wenn der Ausdruck dahinter `False` ergibt, wird ein Fehler ausgelöst. Tests lesen sich fast wie Sätze: „Stelle sicher, dass der Durchmesser bei Radius 5 gleich 10 ist."_
+***
+
+> **Übung: Tests schreiben**
+> `test_kreis.py`
+>
+> 1. Stelle sicher, dass `kreis_funktion.py` aus der vorherigen Übung vorhanden ist.
+> 2. Erstelle eine neue Datei `test_kreis.py` im selben Ordner.
+> 3. Schreibe mindestens drei Testfunktionen für `calc_diameter`, `circumference` und `calc_area`.
+> 4. Führe die Tests mit `pytest test_kreis.py` aus.
+> 5. Verändere eine Funktion in `kreis_funktion.py` absichtlich so, dass sie falsch rechnet — und prüfe, ob pytest den Fehler entdeckt.
+>
+> _Tipp_: Bei Fliesskommazahlen nie mit `==` vergleichen, sondern mit `round()` oder `pytest.approx()`:
+>
+> ```python
+> assert circumference(1) == pytest.approx(2 * math.pi)
+> ```
+
 ***
 > **Übung: Lottosimulation**  
 > `lotto.py`

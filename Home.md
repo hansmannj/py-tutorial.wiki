@@ -1,4 +1,37 @@
 # Willkommen im py-tutorial
 
-Dieses Tutorial stellt die Grundkonzepte und Eigenschaften der Sprache Python vor. Ziel ist nicht die umfangreiche und vollständige Behandlung sämtlicher Sprachmerkmale von Python, sondern die Vermittlung der wichtigsten Eigenschaften, um einen Eindruck von dem zu bekommen, was Python ist, und wie es in der professionellen Entwicklungsumgebung eingesetzt werden kann.
+Dieses Tutorial vermittelt Python für **Geomatiklernende** — praxisnah, mit direktem Bezug zu Koordinaten, Geodaten und den Werkzeugen des Geomatikalltags.
+
+Ziel ist kein vollständiger Sprachkurs, sondern ein solider Einstieg: nach dem Kurs kannst du eigenständige Python-Skripte schreiben, Geodaten verarbeiten und dich in neue Themen einarbeiten.
+
 Das Repository und die Wiki-Pages wurden im Februar 2022 vom [originalen Repo von Elias Raymann](https://github.com/eraymann/py-tutorial/wiki) gecloned.
+
+---
+
+## Kursstruktur
+
+### Tag 1: Grundlagen
+
+| Kapitel | Thema |
+| :--- | :--- |
+| [01 Einleitung](01-Einleitung) | Was ist Python? Erste Schritte im Interpreter |
+| [02 Git und GitHub](02-Git-und-GitHub) | Markdown, Versionskontrolle, Kursnotizen ab Tag 1 |
+| [03 Entwicklungsumgebung](03-Entwicklungsumgebung) | VS Code einrichten, Debugging |
+| [04 Grundlagen](04-Grundlagen) | Datentypen, Operatoren, Variablen - mit LV95-Beispielen |
+| [05 Collections](05-Collections) | Listen, Sets, Tupel, Dictionaries - mit Messpunktdaten |
+| [06 Kontrollstrukturen](06-Kontrollstrukturen) | Schleifen, Verzweigungen, Bounding Box |
+| [07 Benutzereingaben](07-Benutzereingaben) | `sys.argv`, `input()`, f-strings |
+| [08 Funktionen und Tests](08-Funktionen-und-Tests) | Eigene Funktionen, Fehlerbehandlung, pytest |
+| [09 Dateien](09-Dateien) | Dateien lesen und schreiben, CSV mit Koordinaten |
+
+### Tag 2: Werkzeuge und Geo
+
+| Kapitel | Thema |
+| :--- | :--- |
+| [10 Zeit und Datum](10-Zeit-und-Datum) | Zeitstempel, Datumsberechnungen, Datensatz-Alter |
+| [11 Web und APIs](11-Web-und-APIs) | HTTP-Requests, swisstopo-APIs, uv |
+| [12 Geodaten mit Python](12-Geodaten-mit-Python) | GeoPandas, Shapely, pyproj, folium |
+| [13 QGIS Python](13-QGIS-Python) | Python-Konsole in QGIS, PyQGIS |
+| [14 Hilfreiche Tools](14-Hilfreiche-Tools) | pandas, Jupyter Notebooks |
+| [15 Wie weiter?](15-Wie-weiter) | Ressourcen und nächste Schritte |
+| [16 Claude](16-Claude-Code) | KI-gestützte Entwicklung in VS Code |
