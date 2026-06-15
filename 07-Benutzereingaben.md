@@ -23,15 +23,31 @@ print(f"Deine Eingabe war: {user_param}")
 - [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals), wie in `print(f"Deine Eingabe war: {}")` sind eine Möglichkeit, in Strings einen Platzhalter `{}` durch deinen Variablenwert zu ersetzen.
 - Der Userinput wird von Python immer als String interpretiert, auch wenn eine Zahl eingegeben wird. Der Input muss also gegebenenfalls zuerst in den richtigen Datentyp gecastet werden.
 
-> **Übung: Benutzereingaben**  
+> **Übung: Benutzereingaben**
 > `kreis.py`
 >
 > Schreibe ein Skript, das folgendes kann:
-> 
+>
 > - Der Benutzer soll einen Radius als Parameter eingeben
 > - Das Skript berechnet Durchmesser, Umfang und Fläche des Kreises
 >
 > _Tipps_:
 >
-> - entscheide selber, ob du `input()` oder `sys.argv[]` ensetzen möchtest.
-> - importiere das Modul `math` und nutze die Konstante `pi` für die Kreiszahl.
+> - Entscheide selber, ob du `input()` oder `sys.argv[]` einsetzen möchtest.
+> - Importiere das Modul `math` und nutze die Konstante `pi` für die Kreiszahl.
+
+***
+
+> **Übung: Koordinateneingabe**
+> `koordinaten_input.py`
+>
+> Schreibe ein Skript, das den Benutzer nach LV95-Koordinaten (Ostwert und Nordwert) fragt und diese dann formatiert ausgibt.
+>
+> - Gib die Koordinaten im Format `E 2'600'000 / N 1'200'000` aus.
+> - Gib zusätzlich aus, ob der Punkt grob innerhalb der Schweiz liegt (LV95: ca. E 2'480'000–2'840'000, N 1'070'000–1'300'000).
+>
+> _Tipps:_
+>
+> - Der Userinput ist immer ein String — denke an `float()` oder `int()` zum Umwandeln.
+> - Zahlen lassen sich mit f-strings und dem Format-Code `:,.0f` mit Tausendertrennzeichen ausgeben:
+>   `f"{wert:,.0f}"` — ersetze das Komma bei Bedarf mit einem Apostroph über `str.replace()`.

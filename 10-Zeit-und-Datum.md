@@ -1,66 +1,75 @@
 # Zeit und Datum
 
-Zeit und Datum bilden eigene Datentypen, mit denen wir ganz spezifische Berechnungen anstellen können.  
-Dazu wird die Standardfunktionalität von Python mit dem Modul `time` erweitert.  
+Zeit und Datum bilden eigene Datentypen, mit denen wir ganz spezifische Berechnungen anstellen können. Dazu wird die Standardfunktionalität von Python mit dem Modul `time` erweitert.
 
-***
-_Python enthält weitere Module für Datum und Zeit, wie `datetime` oder `calendar`. Für uns reicht aber vorerst `time`._
-***
+In der Geoinformatik begegnen uns Zeitstempel ständig: Messungen haben Aufnahmedaten, GPS-Empfänger liefern Zeitstempel, Geodatensätze enthalten Metadaten mit Erstellungs- und Änderungsdaten.
 
 ## The Epoch
 
-Berechnungen mit Zeit und Datum können sehr kompliziert sein. In vielen Programmiersprachen hat man sich deshalb darauf geeinigt, einen Zeitpunkt anhand der verstrichenen Sekunden seit dem 1. Januar 1970 (**since the Epoch**) anzugeben.  
-Auf diese Weise lassen sich verschiedene Zeiten und Zeitdifferenzen am einfachsten berechnen.  
+Berechnungen mit Zeit und Datum können sehr kompliziert sein. In vielen Programmiersprachen hat man sich deshalb darauf geeinigt, einen Zeitpunkt anhand der verstrichenen Sekunden seit dem 1. Januar 1970 (**since the Epoch**) anzugeben. Auf diese Weise lassen sich Zeitdifferenzen einfach berechnen.
 
 ## Zeit-Tupel
 
-In Python gibt es zudem das Zeit-Tupel, das immer aus den folgenden neun Elementen besteht:
+In Python gibt es das Zeit-Tupel, das immer aus neun Elementen besteht:
 
-- die ersten drei Elemente (0 bis 2) liefern Jahr, Monat und Tag
-- die nächsten drei Elemente (3 bis 5) liefern Stunde, Minute und Sekunde
-- das nächste Element (6) stellt den Wochentag von 0 bis 6 bereit.
-- die laufende Nummer des Tages innerhalb eines Jahres wird von Element 7 geliefert.
-- Informationen über den Status der Sommerzeit liefert das letzte Element 8.
+- Elemente 0–2: Jahr, Monat, Tag
+- Elemente 3–5: Stunde, Minute, Sekunde
+- Element 6: Wochentag (0 = Montag)
+- Element 7: Laufende Nummer des Tages im Jahr
+- Element 8: Sommerzeit-Status
 
 ## Berechnungen
-
-Wenn wir die Konvertierung zwischen Zeit-Tupel und Sekunden seit 1970 beherrschen, können wir umfangreiche Zeitberechnungen vornehmen.  
-Dank spezieller Funktionen können wir Zeiten auch von und nach Text konvertieren.
 
 ```python
 import time
 
-# Aktuelle Zeit in Sekunden seit 'the Epoch'
+# Aktuelle Zeit in Sekunden seit der Epoch
 print(time.time())
 
-# Aktuelle Zeit als Tupel, und einzelne Elemente daraus
+# Aktuelle Zeit als Tupel
 print(time.localtime())
-print(time.localtime().tm_mon)  # Monat
-print(time.localtime().tm_mday)  # Tag
+print(time.localtime().tm_year)   # Jahr
+print(time.localtime().tm_mon)    # Monat
 
-# Umwandlung von Sekunden seit 'the Epoch' in Zeit-Tupel
-print(time.localtime(100000))
+# Text → Zeit-Tupel
+aufnahme = time.strptime("15.03.2024 09:30", "%d.%m.%Y %H:%M")
 
-# Umwandlung von Text, das einem bestimmten Muster entspricht, in Zeit-Tupel
-print(time.strptime("02.05.2016", "%d.%m.%Y"))
+# Zeit-Tupel → Sekunden
+sekunden = time.mktime(aufnahme)
 
-# Umwandlung eines Zeit-Tupels in Sekunden
-print(time.mktime((2016, 4, 29, 0, 0, 0, 4, 120, -1)))
+# Wie viele Tage ist diese Messung her?
+jetzt = time.time()
+tage = (jetzt - sekunden) / 86400
+print(f"Messung ist {tage:.0f} Tage alt")
 
-# Umwandlung von Text in Sekunden seit 'the Epoch'
-print(time.mktime(time.strptime("29.04.2016", "%d.%m.%Y")))
+# Ausgabe formatieren
+print(time.strftime("%A, %d. %B %Y", aufnahme))
 ```
 
-In der Funktion `strptime()` werden für das Datumsformat Platzhalter verwendet.  
-Auch für die individuelle Ausgabe am Bildschirm können diese Platzhalter zusammen mit der Funktion `strftime()` eingesetzt werden.  
-Aus einem Zeit-Tupel können wir ein bestimmtes Element über den Index oder über das Schlüsselwort ansprechen.   
+***
+_Ausführliche Übersicht aller Formatcodes: [Python time-Modul Dokumentation](https://docs.python.org/3/library/time.html)_
+***
 
-Ausführliche Übersicht: https://docs.python.org/3/library/time.html
-
-> **Übung: Geburtstag**  
+> **Übung: Geburtstag**
 > `geburtstag.py`
 >
 > Schreibe ein Programm mit interaktiver Benutzereingabe, das folgende Fragen beantwortet:
 >
 > - An welchem Wochentag wurdest du geboren?
 > - An welchem Wochentag feierst du deinen 30. Geburtstag?
+
+***
+
+> **Übung: Datensatz-Alter**
+> `datensatz_alter.py`
+>
+> In der Geomatik wird oft angegeben, wann ein Datensatz erstellt oder zuletzt aktualisiert wurde.
+>
+> Schreibe ein Skript, das:
+>
+> 1. Den Benutzer nach dem Aufnahmedatum eines Datensatzes fragt (Format: `TT.MM.JJJJ`).
+> 2. Berechnet, wie viele Tage der Datensatz alt ist.
+> 3. Eine Warnung ausgibt, falls der Datensatz älter als 365 Tage ist:
+>    `"Achtung: Datensatz ist älter als 1 Jahr – bitte auf Aktualität prüfen."`
+>
+> _Tipp:_ Nutze `try`/`except` um ungültige Datumseingaben abzufangen.
