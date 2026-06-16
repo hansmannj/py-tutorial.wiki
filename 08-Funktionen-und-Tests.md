@@ -80,13 +80,15 @@ finally:
 Typisches Anwendungsbeispiel: Benutzereingabe validieren.
 
 ```python
-def eingabe_als_zahl(aufforderung: str) -> float:
-    while True:
-        wert = input(aufforderung)
-        try:
-            return float(wert)
-        except ValueError:
-            print(f"'{wert}' ist keine gültige Zahl. Bitte erneut eingeben.")
+while True:
+    wert = input("Bitte eine Zahl eingeben: ")
+    try:
+        zahl = float(wert)
+        break
+    except ValueError:
+        print(f"'{wert}' ist keine gültige Zahl. Bitte erneut eingeben.")
+
+print("Quadrat:", zahl**2)
 ```
 
 > **Übung: Funktion**
