@@ -80,12 +80,17 @@ from shapely.geometry import Point
 p = Point(2600000, 1200000)
 print(p.x, p.y)
 
-# Abstand zwischen zwei Punkten (in Metern, da wir in LV95 arbeiten)
+# Abstand zwischen zwei Punkten - Shapely kennt keine Koordinatensysteme, distance()
+# liefert nur eine "unitless" Zahl in der Einheit der Eingabekoordinaten.
+# Da p und p2 in LV95 (Meter) vorliegen, ist das Ergebnis hier in Metern.
 p2 = Point(2601500, 1201200)
 print(f"Distanz: {p.distance(p2):.1f} m")
 
-# Puffer um einen Punkt (Kreis mit Radius 5 km)
+# Puffer um einen Punkt (Kreis mit Radius 5 km): auch buffer() nimmt die Distanz
+# einfach in der Einheit der Koordinaten entgegen - hier 5000 Meter
 buffer = p.buffer(5000)
+
+# .area ist ebenfalls unitless, also (Koordinaten-Einheit)² - hier m². Deshalb /1e6 für km²
 print(f"Pufferfläche: {buffer.area / 1e6:.2f} km²")
 ```
 
@@ -100,6 +105,9 @@ Erinnert ihr euch an die Bounding-Box-Übung aus Kapitel 5? Dort haben wir von H
 zonen = gpd.read_file("messgebiete.geojson")
 
 # Räumlichen Join: welcher Punkt liegt in welcher Zone?
+# how="left" behält alle Punkte aus gdf, auch wenn sie in keiner Zone liegen.
+# predicate="within" prüft, ob die Geometrie aus gdf vollständig in der aus zonen liegt.
+# Dokumentation: https://geopandas.org/en/stable/docs/reference/api/geopandas.sjoin.html
 result = gpd.sjoin(gdf, zonen, how="left", predicate="within")
 print(result[["name_left", "name_right"]])
 ```
@@ -164,17 +172,21 @@ _GeoPackage (`.gpkg`) ist heute der empfohlene Standard für den Austausch von V
 Für Projekte mit realen Schweizer Geodaten bietet swisstopo freie Geobasisdaten an:
 
 - **swissBOUNDARIES3D**: Gemeinde-, Bezirks- und Kantonsgrenzen
-- **API**: [data.geo.admin.ch](https://data.geo.admin.ch)
-- **Download**: GPKG oder GeoJSON, direkt mit `gpd.read_file()` ladbar
+- **API/Katalog**: [STAC-Katalog von swissBOUNDARIES3D](https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissboundaries3d/items) listet alle Versionen und deren Download-Links auf
+- **Download**: nur als gezipptes GeoPackage, Shapefile, File-GDB oder XTF - kein einzelnes GeoJSON mehr
 
 ```python
-# Kantonsgrenzen direkt von swisstopo laden (benötigt Internetverbindung)
-kantone = gpd.read_file(
-    "https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d-kanton-flaeche.fill/"
-    "swissboundaries3d-kanton-flaeche.fill/"
-    "swissboundaries3d-kanton-flaeche.fill_2056.json"
+import geopandas as gpd
+
+# Kantonsgrenzen direkt von swisstopo laden (benötigt Internetverbindung).
+# /vsizip/vsicurl/ lässt GDAL die ZIP-Datei direkt über HTTP lesen,
+# ohne sie vorher manuell herunterzuladen und zu entpacken.
+url = (
+    "/vsizip/vsicurl/https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/"
+    "swissboundaries3d_2026-01/swissboundaries3d_2026-01_2056_5728.gpkg.zip"
 )
-print(kantone[["KANTONSNUM", "NAME"]].head())
+kantone = gpd.read_file(url, layer="tlm_kantonsgebiet")
+print(kantone[["kantonsnummer", "name"]].head())
 ```
 
 _In Kapitel 14 lernt ihr, wie ihr solche Datensätze mit pandas noch weiter analysieren und filtern könnt._

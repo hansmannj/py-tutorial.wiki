@@ -16,18 +16,16 @@ Hier ein vollständiges Proof-of-Concept, das zeigt, wie man einen swisstopo-Lay
 
 ### Schritt 1: Layer laden
 
-swisstopo stellt swissBOUNDARIES3D als GeoJSON über eine öffentliche URL bereit. QGIS kann diesen Layer direkt von dort laden:
+swisstopo stellt swissBOUNDARIES3D als gezipptes GeoPackage bereit (kein einzelnes GeoJSON mehr). Mit `/vsizip/vsicurl/` liest GDAL die ZIP-Datei direkt über HTTP - ohne sie vorher herunterzuladen und zu entpacken:
 
 ```python
-from qgis.core import QgsVectorLayer, QgsProject
-
 url = (
-    "https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d-kanton-flaeche.fill/"
-    "swissboundaries3d-kanton-flaeche.fill/"
-    "swissboundaries3d-kanton-flaeche.fill_2056.json"
+    "/vsizip/vsicurl/https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/"
+    "swissboundaries3d_2026-01/swissboundaries3d_2026-01_2056_5728.gpkg.zip"
 )
 
-layer = QgsVectorLayer(url, "Kantone", "ogr")
+# |layername=... wählt den Kantons-Layer aus dem GeoPackage (das mehrere Layer enthält)
+layer = QgsVectorLayer(f"{url}|layername=tlm_kantonsgebiet", "Kantone", "ogr")
 
 if layer.isValid():
     QgsProject.instance().addMapLayer(layer)
@@ -35,6 +33,8 @@ if layer.isValid():
 else:
     print("Fehler: Layer konnte nicht geladen werden.")
 ```
+
+`QgsVectorLayer` und `QgsProject` müssen hier nicht importiert werden - die QGIS Python-Konsole lädt `qgis.core` und `qgis.gui` automatisch vor (siehe [PyQGIS Cookbook](https://docs.qgis.org/3.44/en/docs/pyqgis_developer_cookbook/intro.html#scripting-in-the-python-console)). Der Skript-Editor teilt sich dieselbe Umgebung wie die Konsole, also gilt das auch dort.
 
 Der Layer erscheint danach in der QGIS-Legende - genau so, als hätte man ihn manuell über den Layer-Dialog hinzugefügt.
 
@@ -49,15 +49,15 @@ print(layer.fields().names())
 
 ```python
 for feature in list(layer.getFeatures())[:10]:  # max. 10
-    print(feature["NAME"], "–", feature["KANTONSNUM"])
+    print(feature["name"], "–", feature["kantonsnummer"])
 ```
 
 ### Schritt 4: Nach Attribut filtern
 
 ```python
 for feature in layer.getFeatures():
-    if feature["KANTONSNUM"] <= 3:  # BE, ZH, LU (nach KANTONSNUM sortiert)
-        print(feature["NAME"], f"– Fläche: {feature.geometry().area() / 1e6:.0f} km²")
+    if feature["kantonsnummer"] <= 3:  # ZH, BE, LU (nach kantonsnummer sortiert)
+        print(feature["name"], f"– Fläche: {feature.geometry().area() / 1e6:.0f} km²")
 ```
 
 ### Schritt 5: Features selektieren
@@ -93,25 +93,23 @@ print(layer.featureCount())
 layer = iface.activeLayer()
 
 for feature in list(layer.getFeatures())[:10]:  # max. 10, sonst endlos bei grossen Layern
-    name = feature["NAME"]
+    name = feature["name"]
     geom = feature.geometry()
     print(f"{name}: Fläche {geom.area() / 1e6:.0f} km²")
 ```
 
-`feature["NAME"]` greift auf die Attributspalte `NAME` zu - genau wie bei einem Dictionary.
+`feature["name"]` greift auf die Attributspalte `name` zu - genau wie bei einem Dictionary.
 
 ## Ausgewählte Features
 
 ```python
 for feature in layer.selectedFeatures():
-    print(feature["NAME"])
+    print(feature["name"])
 ```
 
 ## Neuen Layer erstellen und hinzufügen
 
 ```python
-from qgis.core import QgsVectorLayer, QgsProject
-
 # Temporären Punktlayer erstellen
 layer = QgsVectorLayer("Point?crs=EPSG:2056", "Meine Punkte", "memory")
 QgsProject.instance().addMapLayer(layer)
