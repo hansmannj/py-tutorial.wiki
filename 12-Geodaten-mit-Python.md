@@ -121,7 +121,14 @@ import folium
 
 # Zentrum der Karte auf den Mittelpunkt der Punkte setzen
 mitte = gdf_wgs84.geometry.union_all().centroid
-karte = folium.Map(location=[mitte.y, mitte.x], zoom_start=10)
+
+# swisstopo-Basiskarte statt OpenStreetMap (WMTS, gleiche Kachelstruktur wie tiles="OpenStreetMap")
+karte = folium.Map(
+    location=[mitte.y, mitte.x],
+    zoom_start=10,
+    tiles="https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-farbe/default/current/3857/{z}/{x}/{y}.jpeg",
+    attr="swisstopo",
+)
 
 # Alle Messpunkte als Marker hinzufügen
 for _, row in gdf_wgs84.iterrows():
