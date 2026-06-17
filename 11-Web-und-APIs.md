@@ -15,10 +15,10 @@ Auf der Webseite heisst es sinngemäss (Details siehe [Dokumentations-PDF](https
 
 Anhand des aufgeführten Beispiels wissen wir, dass unsere URL so aussehen muss:
 
-[https://geodesy.geo.admin.ch/reframe/wgs84tolv03?easting=7.452&northing=46.928&format=json](https://geodesy.geo.admin.ch/reframe/wgs84tolv03?easting=7.452&northing=46.928&format=json)
+[https://geodesy.geo.admin.ch/reframe/wgs84tolv95?easting=7.452&northing=46.928&format=json](https://geodesy.geo.admin.ch/reframe/wgs84tolv95?easting=7.452&northing=46.928&format=json)
 
 Im Browserfenster sehen wir nun das Resultat:
-`{"easting": "601017.990423179", "northing": "197433.9052806796"}`
+`{"easting": "2601018.021312031", "northing": "1197433.9399404076"}`
 
 Nun gilt es das, was wir im Internetbrowser können, mit Python nachzustellen.
 Wir basteln die URL mit den Parametern zusammen zusammen und verwenden Variablen für die Koordinaten.
@@ -121,7 +121,7 @@ _Die Übungsleitung kann euch auch hier gerne helfen._
 > **Übung: Koordinatentransformation**  
 > `koordinaten.py`
 >
-> Das Gebäude von swisstopo hat die WGS84-Koordinaten 46.928°N 7.452°E. Unser Schulungsgebäude liegt bei der LV03-Koordinate 600050m 198760m.
+> Das Gebäude von swisstopo hat die WGS84-Koordinaten 46.928°N 7.452°E. Unser Schulungsgebäude liegt bei der LV95-Koordinate 259971 6m 1198800m.
 >
 > - Wie weit sind die beiden Gebäude (Luftlinie) voneinander entfernt?
 > - Runde das Resultat auf 10m genau
