@@ -61,11 +61,11 @@ _In die allererste Zeile des Scripts exakt folgende Zeile einfügen:_
 >
 > ```text
 > name,ost,nord,hoehe
-> Zimmerwald,2601729,1183388,897.7
-> Bantiger,2613661,1202320,947.3
-> Gurten,2599804,1186920,858.1
-> Chasseral,2570400,1220440,1607.0
-> Napf,2630600,1206070,1408.4
+> Zimmerwald,2602025, 1191761,898
+> Bantiger,2606806, 1202974,947
+> Gurten,2600378, 1196252,858
+> Chasseral,2571227, 1220302,1606
+> Napf,2638131, 1205962,1406
 > ```
 >
 > 1. Lies die Datei `messpunkte.csv` zeilenweise ein.
