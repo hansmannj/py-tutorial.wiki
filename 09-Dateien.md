@@ -10,7 +10,7 @@ with open(datei, "r") as lesezugriff:
 print(inhalt)
 ```
 
-- Das `with open` Statement mit dem Parameterwert `"r"` erlaubt es, einen Lesezugriff (**r**ead) auf eine Datei herzustellen. Im Beispiel heisst er sogar `lesezugriff`, die Benennung ist aber frei.
+- Das `with open` Statement mit dem Parameterwert `"r"` (*raw*) erlaubt es, einen Lesezugriff (**r**ead) auf eine Datei herzustellen. Im Beispiel heisst er sogar `lesezugriff`, die Benennung ist aber frei.
 - Die Funktion `readlines()` liefert eine Liste mit je einem Element pro Zeile
 - Der Zeilenumbruch wird als \n ebenfalls gelesen.
 
