@@ -4,6 +4,23 @@ Bis jetzt haben wir Koordinaten als gewöhnliche Zahlen behandelt - Ostwerte in 
 
 Mit **GeoPandas** und **Shapely** heben wir das auf ein anderes Level - und die Messpunkte, die uns seit Kapitel 4 begleiten, bekommen endlich ihre verdiente Karte.
 
+## Installation
+
+Die Installation der in diesem Kapitel benötigten Module klappt hoffentlich so:
+
+```bash
+uv pip install pandas geopandas folium
+```
+
+oder, falls Ihr ohne virtuelle Umgebung arbeiten wollt:
+
+```bash
+pip install pandas geopandas folium
+```
+
+GeoPandas bringt automatisch **Shapely** (Geometrieoperationen) und **pyproj** (Koordinatentransformation) mit.
+
+
 ## Kurze Einführung: pandas
 
 GeoPandas baut auf **pandas** auf - einem Python-Werkzeug für tabellarische Daten. Wir schauen uns pandas in Kapitel 14 genauer an. Hier nur so viel, wie wir für GeoPandas brauchen:
@@ -19,14 +36,6 @@ print(df["hoehe"].max())            # höchster Wert in der Spalte "hoehe"
 ```
 
 Das war pandas in 30 Sekunden.
-
-## Installation
-
-```bash
-uv pip install geopandas folium
-```
-
-GeoPandas bringt automatisch **Shapely** (Geometrieoperationen) und **pyproj** (Koordinatentransformation) mit.
 
 ## GeoDataFrame - pandas mit Geometrie
 
