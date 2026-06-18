@@ -122,6 +122,6 @@ _Die Übungsleitung kann euch auch hier gerne helfen._
 > **Übung: Webdienste BGDI**  
 > `adresse.py`
 >
-> 1. Studiere die [Dokumentation zu den Webdiensten der Bundes-Geodateninfrastruktur](https://api3.geo.admin.ch/services/sdiservices.html#search).
+> 1. Studiere die [Dokumentation zu den Webdiensten der Bundes-Geodateninfrastruktur](https://docs.geo.admin.ch/access-data/search.html#search).
 > 2. Versuche zu einer beliebigen Adresse die Koordinaten zu erhalten.
->    Beispiel-URL: [SearchServer?searchText=wabern&type=locations](https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=wabern&type=locations)
+>    Beispiel-URL: [SearchServer?searchText=wabern&type=locations](https://docs.geo.admin.ch/access-data/search.html#examples)
