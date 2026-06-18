@@ -34,7 +34,7 @@ else:
     print("Fehler: Layer konnte nicht geladen werden.")
 ```
 
-`QgsVectorLayer` und `QgsProject` müssen hier nicht importiert werden - die QGIS Python-Konsole lädt `qgis.core` und `qgis.gui` automatisch vor (siehe [PyQGIS Cookbook](https://docs.qgis.org/3.44/en/docs/pyqgis_developer_cookbook/intro.html#scripting-in-the-python-console)). Der Skript-Editor teilt sich dieselbe Umgebung wie die Konsole, also gilt das auch dort.
+`QgsVectorLayer` und `QgsProject` müssen hier nicht importiert werden - die QGIS Python-Konsole lädt `qgis.core` und `qgis.utils` automatisch vor (siehe [PyQGIS Cookbook](https://docs.qgis.org/3.44/en/docs/pyqgis_developer_cookbook/intro.html#scripting-in-the-python-console)). Der Skript-Editor teilt sich dieselbe Umgebung wie die Konsole, also gilt das auch dort.
 
 Der Layer erscheint danach in der QGIS-Legende - genau so, als hätte man ihn manuell über den Layer-Dialog hinzugefügt.
 
