@@ -59,29 +59,15 @@ deactivate
 ```
 
 ***
-_Falls das Aktivierungsscript unter Windows aus Sicherheitsgründen blockiert wird, im VSCode-Terminal eingeben:_
+
+Falls das Aktivierungsscript unter Windows aus Sicherheitsgründen blockiert wird, im VSCode-Terminal bitte, gemäss
+[einem alten Forumsbeitrag](https://stackoverflow.com/questions/18713086/virtualenv-wont-activate-on-windows) eingeben:
 
 ```bash
 Set-ExecutionPolicy Unrestricted -Scope Process
 ```
 
 _Dann erneut `.venv\Scripts\activate` ausführen._
-***
-
-***
-_**Innerhalb des Bundesnetzes** (Bundesnetz) kann es sein, dass uv den Proxy nicht automatisch erkennt und die Installation fehlschlägt. In diesem Fall die Proxy-Einstellung einmalig im Terminal setzen, bevor `uv pip install` aufgerufen wird:_
-
-```bash
-# Windows (PowerShell)
-$env:UV_HTTP_PROXY = "http://proxy-bvcol.admin.ch:8080"
-$env:UV_HTTPS_PROXY = "http://proxy-bvcol.admin.ch:8080"
-
-# Linux / macOS
-export UV_HTTP_PROXY=http://proxy-bvcol.admin.ch:8080
-export UV_HTTPS_PROXY=http://proxy-bvcol.admin.ch:8080
-```
-
-_Alternativ liegt im Kursrepository unter `resources/pip.ini` eine Konfigurationsdatei für `pip`, falls Pakete direkt mit `pip install` installiert werden._
 ***
 
 Wer ohne virtuelle Umgebung arbeiten möchte, kann Pakete auch direkt installieren:

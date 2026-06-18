@@ -10,13 +10,13 @@ Die Konsole öffnet man über: **Erweiterungen → Python-Konsole** (oder `Ctrl+
 _Die QGIS Python-Konsole funktioniert auf Windows, macOS und Linux identisch - QGIS bringt sein eigenes Python mit._
 ***
 
-## POC: Kantonsgrenzen von swisstopo laden und auswerten
+## Beispiel: Kantonsgrenzen von swisstopo laden und auswerten
 
-Hier ein vollständiges Proof-of-Concept, das zeigt, wie man einen swisstopo-Layer direkt aus der Python-Konsole lädt und auswertet - ohne vorher irgendetwas manuell zu klicken.
+Hier ein Beispiel, das zeigt, wie man einen swisstopo-Layer direkt aus der Python-Konsole lädt und auswertet - ohne vorher irgendetwas manuell zu klicken.
 
 ### Schritt 1: Layer laden
 
-swisstopo stellt swissBOUNDARIES3D als gezipptes GeoPackage bereit (kein einzelnes GeoJSON mehr). Mit `/vsizip/vsicurl/` liest GDAL die ZIP-Datei direkt über HTTP - ohne sie vorher herunterzuladen und zu entpacken:
+swisstopo stellt swissBOUNDARIES3D als gezipptes GeoPackage bereit. Mit `/vsizip/vsicurl/` liest GDAL die ZIP-Datei direkt über HTTP - ohne sie vorher herunterzuladen und zu entpacken:
 
 ```python
 url = (
