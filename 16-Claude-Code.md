@@ -5,7 +5,7 @@
 Claude ist ein KI-Assistent von Anthropic. In VS Code ist er direkt in den Editor integriert und hilft beim Programmieren: Code erklären, Fehler finden, Funktionen schreiben, Fragen beantworten - alles ohne den Editor zu verlassen.
 
 ***
-_Claude ist kein Autopilot. Er ist ein sehr fähiger Assistent, aber **Du** bist die Geomatikerin / der Geomatiker. Du kennst den fachlichen Kontext, Du trägst die Verantwortung für den Code, und Du entscheidest, ob das Resultat korrekt ist._
+_Claude ist kein Fachexperte. Er ist ein sehr fähiger Assistent, aber **Du** bist die Geomatikerin / der Geomatiker. Du kennst den fachlichen Kontext, Du trägst die Verantwortung für den Code, und Du entscheidest, ob das Resultat korrekt ist._
 ***
 
 ## Installation
@@ -39,7 +39,8 @@ Ein Code-Block im Chat kann direkt mit einem Klick ins aktive File eingefügt we
 
 ## Inline-Vorschläge
 
-Neben dem Chat gibt es auch **Inline-Code-Vorschläge** direkt im Editor: Claude schlägt beim Tippen Codezeilen vor, die man mit `Tab` übernehmen kann - ähnlich wie eine sehr schlaue Autovervollständigung.
+Neben dem Chat gibt es auch **Inline-Code-Vorschläge** direkt im Editor: Claude schlägt beim Tippen Codezeilen vor, die man mit `Tab` übernehmen kann - ähnlich wie eine 
+schlaue Autovervollständigung.
 
 ## Geo-Beispiel: Eine Funktion schreiben lassen
 
