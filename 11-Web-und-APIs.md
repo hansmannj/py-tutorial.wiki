@@ -27,7 +27,7 @@ Wir basteln die URL mit den Parametern zusammen zusammen und verwenden Variablen
 _Für die Kommunikation mit dem Internet ist das Modul `requests` bestens geeignet.
 Dieses ist nicht im Standardpaket von Python enthalten und muss zuerst installiert werden._
 
-### Virtuelle Umgebung mit uv
+### Exkurs: Virtuelle Umgebung mit uv
 
 Eine **virtuelle Umgebung** hält alle installierten Pakete eines Projekts sauber getrennt voneinander. So kann man für jedes Projekt eigene Pakete und Versionen haben, ohne dass sie sich gegenseitig in die Quere kommen.
 
