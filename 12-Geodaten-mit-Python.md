@@ -122,7 +122,7 @@ import folium
 # Zentrum der Karte auf den Mittelpunkt der Punkte setzen
 mitte = gdf_wgs84.geometry.union_all().centroid
 
-# swisstopo-Basiskarte statt OpenStreetMap (WMTS, gleiche Kachelstruktur wie tiles="OpenStreetMap")
+# swisstopo-Pixelkarte als Basemap
 karte = folium.Map(
     location=[mitte.y, mitte.x],
     zoom_start=10,

@@ -121,7 +121,7 @@ _Die Übungsleitung kann euch auch hier gerne helfen._
 > **Übung: Koordinatentransformation**  
 > `koordinaten.py`
 >
-> Das Gebäude von swisstopo hat die WGS84-Koordinaten 46.928°N 7.452°E. Unser Schulungsgebäude liegt bei der LV95-Koordinate 259971 6m 1198800m.
+> Das Gebäude von swisstopo hat die WGS84-Koordinaten 46.928°N 7.452°E. Unser Schulungsgebäude liegt bei der LV95-Koordinate 2600052m, 1198762m.
 >
 > - Wie weit sind die beiden Gebäude (Luftlinie) voneinander entfernt?
 > - Runde das Resultat auf 10m genau
